@@ -1,0 +1,124 @@
+{
+  "id": "bundle--b54cc6ba-b212-4dde-baf3-192c070d3453",
+  "objects": [
+    {
+      "created": "2026-06-16T23:44:00.424Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "BlueKit operates as a mature commercial Phishing-as-a-Service platform offering 87 ready-made phishing kits targeting banks, cloud services, cryptocurrency exchanges, and global brands. The platform features subscription-based access, automated account takeover capabilities, peer-to-peer infrastructure for stealth, and integrated anti-detection tooling. BlueKit supports credential harvesting, session hijacking, and automated post-compromise workflows including password resets and passkey enrollment. The platform includes bulk SMS phishing capabilities, Telegram notifications, hardware wallet seed phrase harvesting, and integration with anti-detect browsers. Operating through Tor and clearnet domains with cryptocurrency payments, BlueKit employs a reseller model enabling white-label redistribution. The platform significantly lowers technical barriers for cybercriminals while providing enterprise-grade phishing infrastructure, posing critical threats to financial institutions, cloud environments, and cryptoc...",
+      "id": "report--b54cc6ba-b212-4dde-baf3-192c070d3453",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-17T08:15:33.644Z",
+      "name": "Bluekit Phishing as a Service (PhaaS)",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--d0828d3f-d28c-47cf-91e4-78bf7c016bdd",
+        "indicator--7eee1de1-c1fb-4fde-b0f3-33badc23d0bc",
+        "indicator--0cb3a29a-bf06-43ad-b185-88ec7d538b3e",
+        "indicator--9862432e-6d4d-4c2d-9b71-3a4cb26efea4",
+        "indicator--60ad7bce-7c05-456d-855c-fd62cf9c4b01",
+        "indicator--123122fc-3cdc-4d49-a5aa-6aac97005bdb"
+      ],
+      "published": "2026-06-16T23:44:00.424Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-16T23:44:00.424Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-16T23:44:00.424Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-16T23:44:01.000Z",
+      "description": "",
+      "id": "indicator--d0828d3f-d28c-47cf-91e4-78bf7c016bdd",
+      "labels": [],
+      "modified": "2026-06-16T23:44:01.000Z",
+      "name": "OTX pulse_name=Bluekit Phishing as a Service (PhaaS)",
+      "pattern": "[file:hashes.MD5 = '2f08ce5a60ec42ffaaac5c46ba18bac8']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T23:44:01.000Z"
+    },
+    {
+      "created": "2026-06-16T23:44:01.000Z",
+      "description": "",
+      "id": "indicator--7eee1de1-c1fb-4fde-b0f3-33badc23d0bc",
+      "labels": [],
+      "modified": "2026-06-16T23:44:01.000Z",
+      "name": "OTX pulse_name=Bluekit Phishing as a Service (PhaaS)",
+      "pattern": "[domain-name:value = 'bluekit.cc']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T23:44:01.000Z"
+    },
+    {
+      "created": "2026-06-16T23:44:01.000Z",
+      "description": "",
+      "id": "indicator--0cb3a29a-bf06-43ad-b185-88ec7d538b3e",
+      "labels": [],
+      "modified": "2026-06-16T23:44:01.000Z",
+      "name": "OTX pulse_name=Bluekit Phishing as a Service (PhaaS)",
+      "pattern": "[domain-name:value = 'bluekit.pk']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T23:44:01.000Z"
+    },
+    {
+      "created": "2026-06-16T23:44:01.000Z",
+      "description": "",
+      "id": "indicator--9862432e-6d4d-4c2d-9b71-3a4cb26efea4",
+      "labels": [],
+      "modified": "2026-06-16T23:44:01.000Z",
+      "name": "OTX pulse_name=Bluekit Phishing as a Service (PhaaS)",
+      "pattern": "[domain-name:value = 'bluekit.su']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T23:44:01.000Z"
+    },
+    {
+      "created": "2026-06-16T23:44:01.000Z",
+      "description": "",
+      "id": "indicator--60ad7bce-7c05-456d-855c-fd62cf9c4b01",
+      "labels": [],
+      "modified": "2026-06-16T23:44:01.000Z",
+      "name": "OTX pulse_name=Bluekit Phishing as a Service (PhaaS)",
+      "pattern": "[domain-name:value = 'bluekit.ws']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T23:44:01.000Z"
+    },
+    {
+      "created": "2026-06-16T23:44:01.000Z",
+      "description": "",
+      "id": "indicator--123122fc-3cdc-4d49-a5aa-6aac97005bdb",
+      "labels": [],
+      "modified": "2026-06-16T23:44:01.000Z",
+      "name": "OTX pulse_name=Bluekit Phishing as a Service (PhaaS)",
+      "pattern": "[domain-name:value = 'bluekitsmi6sd5mjurh3l7n7oeizbedoe2hw2lsljtb5nbxiul6hzkqd.onion']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T23:44:01.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

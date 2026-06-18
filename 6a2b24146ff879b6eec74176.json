@@ -1,0 +1,124 @@
+{
+  "id": "bundle--9da436a7-2c59-4360-b44b-18c9f9b7bb71",
+  "objects": [
+    {
+      "created": "2026-06-11T21:09:40.488Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Threat intelligence has uncovered a significant increase in digital scams and phishing campaigns exploiting the FIFA World Cup 2026, specifically targeting mobile users. Three primary attack campaigns have been identified: The first uses typosquatting and institutional spoofing with fake domains like fifa-tickets[.]vip to deceive ticket buyers. The second mimics major sports retailers such as Nike and Adidas, hiding infrastructure behind Cloudflare to steal payment credentials. The third campaign, dubbed OffsideHire, exploits tournament hiring through sophisticated recruitment fraud using an Adversary-in-the-Middle platform targeting corporate Google Workspace accounts with real-time MFA bypass capabilities. These campaigns leverage emotional urgency, ticket scarcity, and mobile device usage patterns to bypass traditional security controls, posing risks to both individuals and enterprise environments through credential harvesting and session hijacking.",
+      "id": "report--9da436a7-2c59-4360-b44b-18c9f9b7bb71",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-15T19:08:50.962Z",
+      "name": "World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--2543bf14-051d-4845-aeec-32618b832753",
+        "indicator--d213c765-ea34-40c3-92b3-23d4344092e2",
+        "indicator--820137e8-ab9a-4d36-a083-79cdc2830061",
+        "indicator--82fd00a6-8723-4c8a-9388-59c9e5b5fdbd",
+        "indicator--0ea367fa-c467-4348-b74d-1d32c0cbff64",
+        "indicator--9ecf4d1a-c3ed-4bd3-ae2b-5a3fdfdf8541"
+      ],
+      "published": "2026-06-11T21:09:40.488Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-11T21:09:40.488Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-11T21:09:40.488Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-11T21:09:41.000Z",
+      "description": "",
+      "id": "indicator--2543bf14-051d-4845-aeec-32618b832753",
+      "labels": [],
+      "modified": "2026-06-11T21:09:41.000Z",
+      "name": "OTX pulse_name=World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "pattern": "[file:hashes.MD5 = 'ec7b0bc82c00464d8e0a59bc19c585e2']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:41.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:41.000Z",
+      "description": "",
+      "id": "indicator--d213c765-ea34-40c3-92b3-23d4344092e2",
+      "labels": [],
+      "modified": "2026-06-11T21:09:41.000Z",
+      "name": "OTX pulse_name=World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "pattern": "[domain-name:value = 'fifa-careerpath.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:41.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:41.000Z",
+      "description": "",
+      "id": "indicator--820137e8-ab9a-4d36-a083-79cdc2830061",
+      "labels": [],
+      "modified": "2026-06-11T21:09:41.000Z",
+      "name": "OTX pulse_name=World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "pattern": "[domain-name:value = 'fifa-hiring.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:41.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:41.000Z",
+      "description": "",
+      "id": "indicator--82fd00a6-8723-4c8a-9388-59c9e5b5fdbd",
+      "labels": [],
+      "modified": "2026-06-11T21:09:41.000Z",
+      "name": "OTX pulse_name=World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "pattern": "[domain-name:value = 'fifa-hr.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:41.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:41.000Z",
+      "description": "",
+      "id": "indicator--0ea367fa-c467-4348-b74d-1d32c0cbff64",
+      "labels": [],
+      "modified": "2026-06-11T21:09:41.000Z",
+      "name": "OTX pulse_name=World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "pattern": "[domain-name:value = 'fifa-tickets.vip']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:41.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:41.000Z",
+      "description": "",
+      "id": "indicator--9ecf4d1a-c3ed-4bd3-ae2b-5a3fdfdf8541",
+      "labels": [],
+      "modified": "2026-06-11T21:09:41.000Z",
+      "name": "OTX pulse_name=World Cup 2026 Mobile Targeted Phishing: The Global Social Engineering Threat",
+      "pattern": "[domain-name:value = 'fifajobs.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:41.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "bundle--6805bb6c-9739-4dc6-88a1-b4b3519904af",
+  "objects": [
+    {
+      "created": "2026-06-11T16:31:56.655Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A sophisticated malware campaign exploits growing interest in artificial intelligence by distributing malicious files disguised as AI-related learning resources and technical guides. The attack employs an exceptionally complex multi-stage infection chain beginning with compressed archives containing LNK shortcuts and hidden PDF files. Through multiple layers of obfuscation involving PowerShell scripts, batch files, and AutoHotkey loaders, the campaign establishes persistent access and deploys two distinct .NET Remote Access Trojans including AsyncRAT. The intermediate scripts extensively use Simplified Chinese variable names and exhibit coding patterns suggesting AI-assisted development, with cultural references to Chinese mythology used as symbolic aliases for Windows API calls. The attack implements advanced techniques including process hollowing, reflective DLL injection, and scheduled task persistence while actively disabling Windows Defender exclusions to facilitate execution.",
+      "id": "report--6805bb6c-9739-4dc6-88a1-b4b3519904af",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-15T19:17:41.709Z",
+      "name": "Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--b670c6b6-90b0-4f54-8580-0e79172bd551",
+        "indicator--fae833f7-aea6-4741-bc2c-0b61a37ff189",
+        "indicator--e80af8f9-c15f-46a1-a961-54e6fefbf349",
+        "indicator--4ea82f9b-0670-4d12-b223-e6fa45dc4f55",
+        "indicator--25b22fa7-07c2-4fe3-b36b-68ee21cb5466",
+        "indicator--4c28daa4-dbbe-4bca-910e-f758b716c7bf"
+      ],
+      "published": "2026-06-11T16:31:56.655Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-11T16:31:56.655Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-11T16:31:56.655Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-11T16:31:57.000Z",
+      "description": "",
+      "id": "indicator--b670c6b6-90b0-4f54-8580-0e79172bd551",
+      "labels": [],
+      "modified": "2026-06-11T16:31:57.000Z",
+      "name": "OTX pulse_name=Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "pattern": "[file:hashes.'SHA-256' = '61b7fa5a7186cbf73dbc1f03e6e6f6819f5eb1e630a001059d381114bda2f974']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T16:31:57.000Z"
+    },
+    {
+      "created": "2026-06-11T16:31:57.000Z",
+      "description": "",
+      "id": "indicator--fae833f7-aea6-4741-bc2c-0b61a37ff189",
+      "labels": [],
+      "modified": "2026-06-11T16:31:57.000Z",
+      "name": "OTX pulse_name=Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "pattern": "[file:hashes.'SHA-256' = '7d6ee3c6ff8f70b1817aaec82aff1d2babe0b62cafef3975262644743afc0cb8']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T16:31:57.000Z"
+    },
+    {
+      "created": "2026-06-11T16:31:57.000Z",
+      "description": "",
+      "id": "indicator--e80af8f9-c15f-46a1-a961-54e6fefbf349",
+      "labels": [],
+      "modified": "2026-06-11T16:31:57.000Z",
+      "name": "OTX pulse_name=Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "pattern": "[file:hashes.'SHA-256' = '96b486bd7308ef3d6771360800f4c9b48b10697bd4cb69a8589b97b039377ecb']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T16:31:57.000Z"
+    },
+    {
+      "created": "2026-06-11T16:31:57.000Z",
+      "description": "",
+      "id": "indicator--4ea82f9b-0670-4d12-b223-e6fa45dc4f55",
+      "labels": [],
+      "modified": "2026-06-11T16:31:57.000Z",
+      "name": "OTX pulse_name=Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "pattern": "[domain-name:value = 'shampobiskworld.nl']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T16:31:57.000Z"
+    },
+    {
+      "created": "2026-06-11T16:31:57.000Z",
+      "description": "",
+      "id": "indicator--25b22fa7-07c2-4fe3-b36b-68ee21cb5466",
+      "labels": [],
+      "modified": "2026-06-11T16:31:57.000Z",
+      "name": "OTX pulse_name=Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "pattern": "[domain-name:value = 'shampoolagtto.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T16:31:57.000Z"
+    },
+    {
+      "created": "2026-06-11T16:31:57.000Z",
+      "description": "",
+      "id": "indicator--4c28daa4-dbbe-4bca-910e-f758b716c7bf",
+      "labels": [],
+      "modified": "2026-06-11T16:31:57.000Z",
+      "name": "OTX pulse_name=Threat Actors Weaponize AI Hype to Deliver AsyncRAT",
+      "pattern": "[domain-name:value = 'shamppocosmaticso.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T16:31:57.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

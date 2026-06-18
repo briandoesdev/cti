@@ -1,0 +1,383 @@
+{
+  "id": "bundle--58295a6e-c061-4cde-8240-3a2c51bc7693",
+  "objects": [
+    {
+      "created": "2026-06-16T04:27:32.065Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Trojanized Visual Studio Code extensions distributed via the Open VSX marketplace deliver a sophisticated WebAssembly-based attack chain. The extensions ship ChaCha20-encrypted TinyGo-compiled WebAssembly modules that poll the Solana blockchain for command-and-control instructions embedded in transaction memos. This novel dead-drop technique allows attackers to rotate infrastructure without hardcoded servers. Once activated, the modules read attacker instructions from a monitored Solana wallet address, then execute platform-specific download-and-execute commands via Node.js child_process to deploy second-stage payloads. The campaign impersonates legitimate extensions on Open VSX, exploiting cross-registry trust gaps to target VSCodium, Cursor, Windsurf, and other VS Code forks. Attribution points to GlassWorm-associated tradecraft with medium confidence, representing a new WebAssembly-based variant of previously documented supply chain compromise techniques.",
+      "id": "report--58295a6e-c061-4cde-8240-3a2c51bc7693",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-16T11:22:59.831Z",
+      "name": "WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--ca05b27f-d483-40dd-9027-6bcda99f35d2",
+        "indicator--55a0f281-9e72-4caa-b228-b11cd06d496c",
+        "indicator--bdf90314-8a6e-487c-88d0-31fd20412b84",
+        "indicator--6543c879-df95-4149-ad07-2d024f7cc5c0",
+        "indicator--c26cb21a-f75d-4c4d-8f39-ea00eaab95bb",
+        "indicator--b3bd4f64-bd23-42d6-b3c6-529c625ae3ec",
+        "indicator--d1c2ebe7-0eda-4aee-903a-054286ce9e19",
+        "indicator--9e5a16dd-99e0-461f-b786-ef5f8970412b",
+        "indicator--a2ff0b8e-4300-40d5-8c7b-9989902235f7",
+        "indicator--f522e61d-985d-42e8-92d2-bbe9fbab63c7",
+        "indicator--9535164d-c1fd-417b-bf78-c237f6ce287f",
+        "indicator--389a07bb-1ed4-4c70-9b1a-6069fbe45bbe",
+        "indicator--91fec901-d97a-4db6-a8d9-bb6c2ad6ffe2",
+        "indicator--433871dd-4587-426e-bac4-87c57d7231e8",
+        "indicator--a9acad67-247d-4b60-8f03-581cb2078ba6",
+        "indicator--b5fc17f8-7d10-473e-aba3-8e7fdf799eb5",
+        "indicator--5285f326-30af-4b1c-8696-92a98070a1ea",
+        "indicator--4c70f43d-db4c-4967-8d91-5ea66296580d",
+        "threat-actor--840d6ea8-e269-4ebe-81fa-3084fa44ad13"
+      ],
+      "published": "2026-06-16T04:27:32.065Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-16T04:27:32.065Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-16T04:27:32.065Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--ca05b27f-d483-40dd-9027-6bcda99f35d2",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.MD5 = '4e143876eeaf5e767a9971f603b0f13c']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--55a0f281-9e72-4caa-b228-b11cd06d496c",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.MD5 = 'b262b8d2ac2f0ab3c78251db44ecf3ac']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--bdf90314-8a6e-487c-88d0-31fd20412b84",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.MD5 = 'f595fb7867beb76b4deab53fa328e0a2']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--6543c879-df95-4149-ad07-2d024f7cc5c0",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.'SHA-1' = '824e601b599b9ad97ee12f0b3a72efd20ba59d47']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--c26cb21a-f75d-4c4d-8f39-ea00eaab95bb",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.'SHA-1' = '8ebac142e34a20c297d3ccaca7ee5d9ddd24fed4']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--b3bd4f64-bd23-42d6-b3c6-529c625ae3ec",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.'SHA-1' = 'c0ed7d575fe8085e942898c9a26f15992c895ba9']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--d1c2ebe7-0eda-4aee-903a-054286ce9e19",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.'SHA-256' = '1e283327ad048bea39f4a8501770858a20f3555e87fe3e202274f2e87f8a3c25']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--9e5a16dd-99e0-461f-b786-ef5f8970412b",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.'SHA-256' = '3aa31999398e7f80231c03d7137ffdb554a84b83dbcffc59ce16c9a65f9e5d58']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--a2ff0b8e-4300-40d5-8c7b-9989902235f7",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[file:hashes.'SHA-256' = '558b4f1d9a263c13756ab0126c09dd080c85ba405b29488e1c4e6aa68b554f1f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--f522e61d-985d-42e8-92d2-bbe9fbab63c7",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[ipv4-addr:value = '45.150.34.158']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z",
+      "valid_until": "2026-07-16T04:00:00.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--9535164d-c1fd-417b-bf78-c237f6ce287f",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'http://dodod.lat/darwin/i/_']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--389a07bb-1ed4-4c70-9b1a-6069fbe45bbe",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'http://dodod.lat/linux/i/_']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--91fec901-d97a-4db6-a8d9-bb6c2ad6ffe2",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'http://dodod.lat/win32/i/_']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--433871dd-4587-426e-bac4-87c57d7231e8",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'https://dodod.lat/']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--a9acad67-247d-4b60-8f03-581cb2078ba6",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'https://dodod.lat/darwin/i/_']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--b5fc17f8-7d10-473e-aba3-8e7fdf799eb5",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'https://dodod.lat/linux/i/_']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--5285f326-30af-4b1c-8696-92a98070a1ea",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[url:value = 'https://dodod.lat/win32/i/_']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "created": "2026-06-16T04:27:32.000Z",
+      "description": "",
+      "id": "indicator--4c70f43d-db4c-4967-8d91-5ea66296580d",
+      "labels": [],
+      "modified": "2026-06-16T04:27:32.000Z",
+      "name": "OTX pulse_name=WebAssembly Malware Found in Trojanized Open VSX Extensions",
+      "pattern": "[domain-name:value = 'dodod.lat']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T04:27:32.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-06-16T04:27:32.065Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--840d6ea8-e269-4ebe-81fa-3084fa44ad13",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-06-16T04:27:32.065Z",
+      "name": "GlassWorm",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

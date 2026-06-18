@@ -1,0 +1,218 @@
+{
+  "id": "bundle--1b096b5a-641a-456e-8d94-253db03040e9",
+  "objects": [
+    {
+      "created": "2026-06-11T21:09:37.861Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "An FBI investigation identified Denis Nikolayevich Obrezko, a Russian national, as facilitating cyber intrusions conducted by the Russia-aligned threat group Void Blizzard. Between June and July 2024, multiple U.S. companies across various sectors were targeted in a large-scale cyber espionage campaign involving mass email harvesting and unauthorized access. The threat actors utilized stolen session tokens, proxy services, and VPNs to authenticate to victim Office 365 environments and exfiltrate data. Obrezko allegedly obtained critical infrastructure including a virtual private server and domain registration used in these attacks. FBI investigation linked Obrezko through cryptocurrency transactions, email accounts, phone numbers, and IP addresses to domains and infrastructure used in the intrusion campaign. Eleven U.S. companies have confirmed unauthorized access, representing only a fraction of suspected victims nationwide.",
+      "id": "report--1b096b5a-641a-456e-8d94-253db03040e9",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-15T19:15:30.295Z",
+      "name": "Affidavit in Support of Application for Criminal Complaint",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--d0c9dc21-e4e9-4d93-a582-cf74b2d3581b",
+        "indicator--cc2022d5-b30f-4cd0-bde2-bb42dd0dee9c",
+        "indicator--b240dc84-7f33-41fe-9e16-73049a1c79a8",
+        "indicator--08c70e62-dd9e-47d3-ace3-12d05ef033b6",
+        "indicator--c7d053d8-257f-4155-8798-cba66f29d00f",
+        "indicator--f7b09be7-115c-4630-883b-111d729bacf7",
+        "indicator--ff9936ca-cafa-4075-be52-3816203e6b31",
+        "threat-actor--7a73fb7b-9fd9-4ac4-b9a7-9521dcc8eed4"
+      ],
+      "published": "2026-06-11T21:09:37.861Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-11T21:09:37.861Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-11T21:09:37.861Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--d0c9dc21-e4e9-4d93-a582-cf74b2d3581b",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[ipv4-addr:value = '172.86.75.235']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z",
+      "valid_until": "2026-07-11T21:00:00.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--cc2022d5-b30f-4cd0-bde2-bb42dd0dee9c",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[url:value = 'http://lnstagram.com/wlsperrrrr/']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--b240dc84-7f33-41fe-9e16-73049a1c79a8",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[domain-name:value = 'ebsummlt.eu']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--08c70e62-dd9e-47d3-ace3-12d05ef033b6",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[domain-name:value = 'ffice365.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--c7d053d8-257f-4155-8798-cba66f29d00f",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[domain-name:value = 'lnstagram.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--f7b09be7-115c-4630-883b-111d729bacf7",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[domain-name:value = 'micsroft.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z"
+    },
+    {
+      "created": "2026-06-11T21:09:38.000Z",
+      "description": "",
+      "id": "indicator--ff9936ca-cafa-4075-be52-3816203e6b31",
+      "labels": [],
+      "modified": "2026-06-11T21:09:38.000Z",
+      "name": "OTX pulse_name=Affidavit in Support of Application for Criminal Complaint",
+      "pattern": "[domain-name:value = 'miscrsosoft.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:38.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-06-11T21:09:37.861Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--7a73fb7b-9fd9-4ac4-b9a7-9521dcc8eed4",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-06-11T21:09:37.861Z",
+      "name": "Void Blizzard",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bundle--62b522c1-f7d4-40fe-80e4-1da691f55473",
+  "objects": [
+    {
+      "created": "2026-06-11T21:09:40.035Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "The 2026 FIFA World Cup presents a concentrated attack surface spanning three nations, 16 cities, and billions of viewers. Cybercriminals have already launched phishing campaigns, fraudulent ticket sales, and brand impersonation schemes targeting governments, sponsors, broadcasters, transportation providers, and telecommunications companies. Financially motivated actors are exploiting tournament-related interest through credential theft and payment fraud. Hacktivist and state-aligned groups, including pro-Iranian actors like Handala and CyberAv3ngers, may conduct DDoS attacks, website defacements, or espionage operations amid heightened geopolitical tensions involving Iran, the United States, and Russia. Ransomware groups such as Qilin, DragonForce, Akira, and Play may target organizations reliant on continuous service availability. Thousands of FIFA-themed domains have been registered, many exhibiting characteristics associated with fraud campaigns. Organizations throughout the ecosystem face elevated ris...",
+      "id": "report--62b522c1-f7d4-40fe-80e4-1da691f55473",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-15T19:10:01.751Z",
+      "name": "Defending the Digital Pitch: World Cup 2026 Cyber Threats",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--db55305d-f50c-4634-91e7-e1512ca53dc5"
+      ],
+      "published": "2026-06-11T21:09:40.035Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-11T21:09:40.035Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-11T21:09:40.035Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-11T21:09:40.000Z",
+      "description": "",
+      "id": "indicator--db55305d-f50c-4634-91e7-e1512ca53dc5",
+      "labels": [],
+      "modified": "2026-06-11T21:09:40.000Z",
+      "name": "OTX pulse_name=Defending the Digital Pitch: World Cup 2026 Cyber Threats",
+      "pattern": "[domain-name:value = 'fifaticket2026vip.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-11T21:09:40.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

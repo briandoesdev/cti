@@ -1,0 +1,96 @@
+{
+  "id": "bundle--55a7abc2-4a64-427e-a96a-99fe8b2a6088",
+  "objects": [
+    {
+      "created": "2026-06-16T05:29:40.423Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "An investigation revealed a malicious email campaign directing victims to download a ZIP file from MediaFire. The infection chain began with a Python setup executable (Setu.exe) that side-loaded a malicious 400 MB python37.dll containing repeated byte padding. The DLL performed process injection into dllhost.exe, establishing communication with a C2 server at 138.124.186.2:7000. The threat actor deployed three persistence mechanisms: a PowerShell-based path, a fake EdgeUpdate Python executable with scheduled task, and NetSupport RMM as a third access method. The analysis highlights the importance of comparing file timestamps during triage to identify malicious artifacts within compressed archives.",
+      "id": "report--55a7abc2-4a64-427e-a96a-99fe8b2a6088",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-16T16:32:35.529Z",
+      "name": "Investigation of email-based attack delivering MediaFire ZIP file with execution chain analysis",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--41ef165f-3703-4cc4-9c27-f7d85479636b",
+        "indicator--82821a80-8b7e-48ae-a096-9c809b65c9cf",
+        "indicator--c12a6685-a881-4af5-9a79-bb8105c94d02",
+        "indicator--e4a0bc56-1360-495f-93a1-6bb819865c3a"
+      ],
+      "published": "2026-06-16T05:29:40.423Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-16T05:29:40.423Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-16T05:29:40.423Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-16T05:29:41.000Z",
+      "description": "",
+      "id": "indicator--41ef165f-3703-4cc4-9c27-f7d85479636b",
+      "labels": [],
+      "modified": "2026-06-16T05:29:41.000Z",
+      "name": "OTX pulse_name=Investigation of email-based attack delivering MediaFire ZIP file with execution chain analysis",
+      "pattern": "[ipv4-addr:value = '138.124.186.2']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T05:29:41.000Z",
+      "valid_until": "2026-07-16T05:00:00.000Z"
+    },
+    {
+      "created": "2026-06-16T05:29:41.000Z",
+      "description": "",
+      "id": "indicator--82821a80-8b7e-48ae-a096-9c809b65c9cf",
+      "labels": [],
+      "modified": "2026-06-16T05:29:41.000Z",
+      "name": "OTX pulse_name=Investigation of email-based attack delivering MediaFire ZIP file with execution chain analysis",
+      "pattern": "[ipv4-addr:value = '185.76.243.85']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T05:29:41.000Z",
+      "valid_until": "2026-07-16T05:00:00.000Z"
+    },
+    {
+      "created": "2026-06-16T05:29:41.000Z",
+      "description": "",
+      "id": "indicator--c12a6685-a881-4af5-9a79-bb8105c94d02",
+      "labels": [],
+      "modified": "2026-06-16T05:29:41.000Z",
+      "name": "OTX pulse_name=Investigation of email-based attack delivering MediaFire ZIP file with execution chain analysis",
+      "pattern": "[domain-name:value = 'bsc.blockrazor.xyz']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T05:29:41.000Z"
+    },
+    {
+      "created": "2026-06-16T05:29:41.000Z",
+      "description": "",
+      "id": "indicator--e4a0bc56-1360-495f-93a1-6bb819865c3a",
+      "labels": [],
+      "modified": "2026-06-16T05:29:41.000Z",
+      "name": "OTX pulse_name=Investigation of email-based attack delivering MediaFire ZIP file with execution chain analysis",
+      "pattern": "[domain-name:value = 'xn--fiqq24b9hejs1c.clickvector.tech']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T05:29:41.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

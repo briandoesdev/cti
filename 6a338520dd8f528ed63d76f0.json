@@ -1,0 +1,124 @@
+{
+  "id": "bundle--ff7c21d5-5e78-48cb-a08d-efa473886243",
+  "objects": [
+    {
+      "created": "2026-06-18T05:41:52.250Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Microsoft Threat Intelligence discovered a large-scale npm supply chain attack compromising over 140 packages in the mastra and @mastra scopes. The attack originated from takeover of the ehindero npm maintainer account, which published poisoned package versions introducing easy-day-js, a malicious typosquat of the popular dayjs library. The malicious package executed a postinstall hook that deployed an obfuscated dropper script, disabled TLS certificate verification, contacted command-and-control infrastructure at 23.254.164.92 and 23.254.164.123, and downloaded a second-stage payload. This 41KB cross-platform Node.js implant installed persistence mechanisms, performed cryptocurrency wallet inventory, exfiltrated browser history and host reconnaissance data, and on Windows performed reflective .NET assembly injection for fileless in-memory code execution. Any developer workstation or CI/CD pipeline executing npm install after compromise was potentially exposed regardless of code usage.",
+      "id": "report--ff7c21d5-5e78-48cb-a08d-efa473886243",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-18T14:30:12.476Z",
+      "name": "From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--0f60f27b-95b6-43d8-a396-7f5d64a0b005",
+        "indicator--7774473b-59eb-42d7-86c1-cf8baf2cb4a8",
+        "indicator--f251947e-10bd-4759-98f8-4a4ac1176c13",
+        "indicator--ba3be7c2-c7fc-408a-a657-b72d25b74fe2",
+        "indicator--40bf39af-dd76-44a6-890f-f02069eaee27",
+        "indicator--8669c5ae-5640-4064-bef4-3f8346718a68"
+      ],
+      "published": "2026-06-18T05:41:52.250Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-18T05:41:52.250Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-18T05:41:52.250Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-18T05:41:53.000Z",
+      "description": "",
+      "id": "indicator--0f60f27b-95b6-43d8-a396-7f5d64a0b005",
+      "labels": [],
+      "modified": "2026-06-18T05:41:53.000Z",
+      "name": "OTX pulse_name=From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "pattern": "[file:hashes.'SHA-256' = '221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-18T05:41:53.000Z"
+    },
+    {
+      "created": "2026-06-18T05:41:53.000Z",
+      "description": "",
+      "id": "indicator--7774473b-59eb-42d7-86c1-cf8baf2cb4a8",
+      "labels": [],
+      "modified": "2026-06-18T05:41:53.000Z",
+      "name": "OTX pulse_name=From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "pattern": "[file:hashes.'SHA-256' = '4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-18T05:41:53.000Z"
+    },
+    {
+      "created": "2026-06-18T05:41:53.000Z",
+      "description": "",
+      "id": "indicator--f251947e-10bd-4759-98f8-4a4ac1176c13",
+      "labels": [],
+      "modified": "2026-06-18T05:41:53.000Z",
+      "name": "OTX pulse_name=From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "pattern": "[file:hashes.'SHA-256' = 'ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-18T05:41:53.000Z"
+    },
+    {
+      "created": "2026-06-18T05:41:53.000Z",
+      "description": "",
+      "id": "indicator--ba3be7c2-c7fc-408a-a657-b72d25b74fe2",
+      "labels": [],
+      "modified": "2026-06-18T05:41:53.000Z",
+      "name": "OTX pulse_name=From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "pattern": "[file:hashes.'SHA-256' = 'b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-18T05:41:53.000Z"
+    },
+    {
+      "created": "2026-06-18T05:41:53.000Z",
+      "description": "",
+      "id": "indicator--40bf39af-dd76-44a6-890f-f02069eaee27",
+      "labels": [],
+      "modified": "2026-06-18T05:41:53.000Z",
+      "name": "OTX pulse_name=From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "pattern": "[file:hashes.'SHA-256' = 'b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-18T05:41:53.000Z"
+    },
+    {
+      "created": "2026-06-18T05:41:53.000Z",
+      "description": "",
+      "id": "indicator--8669c5ae-5640-4064-bef4-3f8346718a68",
+      "labels": [],
+      "modified": "2026-06-18T05:41:53.000Z",
+      "name": "OTX pulse_name=From package to postinstall payload: Inside the Mastra npm supply chain compromise",
+      "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-18T05:41:53.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

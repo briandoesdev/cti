@@ -1,0 +1,578 @@
+{
+  "id": "bundle--087bf46b-741a-422e-ad2c-14f2e2f48444",
+  "objects": [
+    {
+      "created": "2026-06-16T14:44:33.091Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Attackers deploying DragonForce ransomware against a major U.S. services firm concealed their command-and-control traffic within Microsoft Teams relay infrastructure using Backdoor.Turn, a custom Go-based remote access trojan. This novel technique leverages anonymous Teams visitor tokens and TURN relay servers to mask malicious communications as legitimate Microsoft traffic. The intrusion lasted one to two months, beginning in December 2025 with exploitation of an SQL server vulnerability. Attackers employed sophisticated defense evasion tactics including DLL side-loading with VirtualBox executables and multiple Bring Your Own Vulnerable Driver techniques. They exploited a previously unknown vulnerability in Huawei's HWAuidoOs2Ec.sys driver, along with several other vulnerable drivers, to terminate security processes at kernel level. The campaign demonstrates DragonForce's evolution into a highly capable ransomware cartel with advanced operational maturity.",
+      "id": "report--087bf46b-741a-422e-ad2c-14f2e2f48444",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-16T17:44:52.267Z",
+      "name": "Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--7919572a-9c98-420f-b43b-ef7626d3b211",
+        "indicator--90db2f6d-be75-429f-bda2-d76ccaf6f2a4",
+        "indicator--0831c8ae-476d-4c87-b499-6b867f47b478",
+        "indicator--993a43ca-58f6-4502-9724-9468233f9c50",
+        "indicator--13c9f735-5e35-47b4-846c-fede63379e37",
+        "indicator--a1724d01-07b4-4347-83ee-9926a5ecb58f",
+        "indicator--aaddce36-bcba-4375-82c2-24e658d415b9",
+        "indicator--3ea5bfa0-0c1d-439f-a58c-4da72faa13c0",
+        "indicator--253a917f-a76a-4651-8ff7-e881fa5acfb2",
+        "indicator--de514ceb-be25-4a5d-a5a9-77dfd768958a",
+        "indicator--e2dcf815-8ac9-4ca9-9a48-9217bc5e9d33",
+        "indicator--541f735f-30e3-402d-b6f5-65af0127396b",
+        "indicator--f3e3ef19-8213-4d37-b657-9fbbaf535bcd",
+        "indicator--7a1639dd-a3a2-487b-96a4-1e3c4e5d931a",
+        "indicator--950db44a-94b6-45c5-bdab-912429a1a8a9",
+        "indicator--861af871-d819-4632-919f-3d81377a6a42",
+        "indicator--a4e0ed9f-e5ae-472d-a8f8-5f79f01cc158",
+        "indicator--ec935aad-c565-4ace-b7e2-8745f04ed7e1",
+        "indicator--d5aa913f-d4ef-4659-ad15-2f732c7efe8a",
+        "indicator--3062e0e7-ae72-49ef-8dd7-e90fb230290d",
+        "indicator--cef23b79-1915-49d2-af91-8ee286102a16",
+        "indicator--8433707a-fb39-4caa-90d7-44e8202d2f29",
+        "indicator--1eaeafae-0f66-4ade-a899-3389d5af8da5",
+        "indicator--c38a149e-3a11-4dcb-bd4f-6e4e364adb36",
+        "indicator--6fa82ffb-29a0-4b8f-893c-fa09a15ff776",
+        "indicator--d0f767c1-ce3b-46df-93bd-3dab43f642b7",
+        "indicator--ab87643d-3c37-4ab8-8cca-ce552db381e0",
+        "indicator--c33c8427-a677-4abd-be94-52f415adb7f1",
+        "threat-actor--420830ab-f4b0-4023-a9a6-089bad436f8b",
+        "vulnerability--c5b2afce-cea7-4c89-b7af-db2a81459dbc",
+        "vulnerability--2a71c29c-48c0-4c35-8687-60ed1591d1b7",
+        "vulnerability--dc3420cf-4f57-4ac8-9169-ea8677c830e6"
+      ],
+      "published": "2026-06-16T14:44:33.091Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-16T14:44:33.091Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-16T14:44:33.091Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--7919572a-9c98-420f-b43b-ef7626d3b211",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.MD5 = 'ecb1d69999a730760b3c5654920f0ef6']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--90db2f6d-be75-429f-bda2-d76ccaf6f2a4",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-1' = 'b4ddb0adf94e28b53e392900c5ff2f538616441b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--0831c8ae-476d-4c87-b499-6b867f47b478",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '048e18416177de2ead251abdf4d89837f6807c6aba4d5b1debe49adfdecbf05c']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--993a43ca-58f6-4502-9724-9468233f9c50",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '65ab49119c845801f29a57e8aa177146b2ffbd289d4278109b146f933380f951']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--13c9f735-5e35-47b4-846c-fede63379e37",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '6bbf10bcbef7ac5102b54c81137859891a3802dbacd888be90f990d50e18b0b4']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--a1724d01-07b4-4347-83ee-9926a5ecb58f",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '6f9fbe29f8cc2788e2bc9d631e0eea2a8e9837076837b55838005a0e654f0a9e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--aaddce36-bcba-4375-82c2-24e658d415b9",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '821da79d727351dd67ce5df7950e9a3de6647a3cf474bb3a093f67507fed92a6']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--3ea5bfa0-0c1d-439f-a58c-4da72faa13c0",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '8284c8676cc22c4b2e66826ac16986da7ddecba1f2776b16771be17bfdc45dc2']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--253a917f-a76a-4651-8ff7-e881fa5acfb2",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '82b37a92589dfd4d67ca87eb9e52ac8e682e8e60d2211f59074cd5ccc693013b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--de514ceb-be25-4a5d-a5a9-77dfd768958a",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '8a4033425d36cd99fe23e6faef9764fbf555f362ebdb5b72379342fbbe4c5531']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--e2dcf815-8ac9-4ca9-9a48-9217bc5e9d33",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = '9335f61f8ad276d94455c5b6876fea48152c3cea759f2598c8108ee461fa5759']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--541f735f-30e3-402d-b6f5-65af0127396b",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'aea26980059ef2ad11e99556a4edfa1f8ec769fa9f06aa573b81bedf319954b5']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--f3e3ef19-8213-4d37-b657-9fbbaf535bcd",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'cd078957167e1af4de39aecdb981cd14156fa81d5a9c6ac51e74ae5b6199a12a']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--7a1639dd-a3a2-487b-96a4-1e3c4e5d931a",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'ce66b8221446c9b6d83f0ce6382f430e519601641e5daaaf1ca7a8a8806cb0b0']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--950db44a-94b6-45c5-bdab-912429a1a8a9",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'd0da2832ae1e13a98f7ce7e33a66c1b0d9797b81f69ece134e4462ea55ac923e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--861af871-d819-4632-919f-3d81377a6a42",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'd20a3c928761fe00ac522eeb474612b5804cd9108453ea8591106d5d4428428e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--a4e0ed9f-e5ae-472d-a8f8-5f79f01cc158",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'e45b18c93d187aac5c4486f57483bc87580e15def82a312bfb377ff16eb96b22']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--ec935aad-c565-4ace-b7e2-8745f04ed7e1",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[file:hashes.'SHA-256' = 'f174c19902523dcf005fa044b6598403a5e5c0a5982398d1bc0dcc5ec1cd351b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--d5aa913f-d4ef-4659-ad15-2f732c7efe8a",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[ipv4-addr:value = '62.164.177.25']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z",
+      "valid_until": "2026-07-16T14:00:00.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--3062e0e7-ae72-49ef-8dd7-e90fb230290d",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[url:value = 'http://192.36.27.51/TechSupV18Fix3.zip']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--cef23b79-1915-49d2-af91-8ee286102a16",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'comunidadesparentais.com.br']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--8433707a-fb39-4caa-90d7-44e8202d2f29",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'glanz-gmbh.de']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--1eaeafae-0f66-4ade-a899-3389d5af8da5",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'mysimerp.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--c38a149e-3a11-4dcb-bd4f-6e4e364adb36",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'professionalhomebasedbusiness.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--6fa82ffb-29a0-4b8f-893c-fa09a15ff776",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'projetosmecanicos.com.br']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--d0f767c1-ce3b-46df-93bd-3dab43f642b7",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'safefire.jo']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--ab87643d-3c37-4ab8-8cca-ce552db381e0",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'socialbizsolutions.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "description": "",
+      "id": "indicator--c33c8427-a677-4abd-be94-52f415adb7f1",
+      "labels": [],
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "OTX pulse_name=Attackers Weaponize Microsoft Teams Relays to Stay Hidden",
+      "pattern": "[domain-name:value = 'turnkeyaiagents.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-16T14:44:34.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-06-16T14:44:33.091Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--420830ab-f4b0-4023-a9a6-089bad436f8b",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-06-16T14:44:33.091Z",
+      "name": "DragonForce",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2023-52271",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--c5b2afce-cea7-4c89-b7af-db2a81459dbc",
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "CVE-2023-52271",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2025-1055",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--2a71c29c-48c0-4c35-8687-60ed1591d1b7",
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "CVE-2025-1055",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-06-16T14:44:34.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2025-61155",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--dc3420cf-4f57-4ac8-9169-ea8677c830e6",
+      "modified": "2026-06-16T14:44:34.000Z",
+      "name": "CVE-2025-61155",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

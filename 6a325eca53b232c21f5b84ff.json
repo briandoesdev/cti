@@ -1,0 +1,202 @@
+{
+  "id": "bundle--308841ee-486e-4924-b721-62f3c1a9f90d",
+  "objects": [
+    {
+      "created": "2026-06-17T08:46:02.049Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A new campaign has been identified utilizing a valid digital signature from a Chinese technology company that remains unrevoked. The attack chain employs a dropper that retrieves an extension-based module list from command and control infrastructure. The malicious payloads exploit DLL Side-Loading techniques through a legitimate Tencent-signed executable to achieve code execution. The infrastructure includes Google Cloud Storage and a dedicated domain for command and control operations. Multiple components have been identified including an EXE dropper, DLL loader, DAT payload, and the legitimate Tencent executable used for side-loading purposes.",
+      "id": "report--308841ee-486e-4924-b721-62f3c1a9f90d",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-17T08:58:22.216Z",
+      "name": "New APT-Q-27 sample spotted",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--83da6dd2-9d31-4ce1-9763-7ff0e1e244bd",
+        "indicator--2897320a-ba66-48ec-959a-fde2ae9228d5",
+        "indicator--4838f9ba-fc2a-4c1b-ae92-df6b195347be",
+        "indicator--1e1926e4-44ba-47f9-8748-9fe13a4e0f3e",
+        "indicator--a46431c3-d261-4cf1-b98f-1346c18663d3",
+        "indicator--0227015d-7e8c-4140-a455-db7f36518bd8",
+        "threat-actor--3ac7614b-c1b5-4891-a89f-998efa815f93"
+      ],
+      "published": "2026-06-17T08:46:02.049Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-17T08:46:02.049Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-17T08:46:02.049Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-17T08:46:02.000Z",
+      "description": "",
+      "id": "indicator--83da6dd2-9d31-4ce1-9763-7ff0e1e244bd",
+      "labels": [],
+      "modified": "2026-06-17T08:46:02.000Z",
+      "name": "OTX pulse_name=New APT-Q-27 sample spotted",
+      "pattern": "[file:hashes.MD5 = '130fbe74fea31b30b59b071ccf22bf68']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-17T08:46:02.000Z"
+    },
+    {
+      "created": "2026-06-17T08:46:02.000Z",
+      "description": "",
+      "id": "indicator--2897320a-ba66-48ec-959a-fde2ae9228d5",
+      "labels": [],
+      "modified": "2026-06-17T08:46:02.000Z",
+      "name": "OTX pulse_name=New APT-Q-27 sample spotted",
+      "pattern": "[file:hashes.MD5 = '1d1808686dbf36138f3067c34566d627']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-17T08:46:02.000Z"
+    },
+    {
+      "created": "2026-06-17T08:46:02.000Z",
+      "description": "",
+      "id": "indicator--4838f9ba-fc2a-4c1b-ae92-df6b195347be",
+      "labels": [],
+      "modified": "2026-06-17T08:46:02.000Z",
+      "name": "OTX pulse_name=New APT-Q-27 sample spotted",
+      "pattern": "[file:hashes.MD5 = '8838df7298abf4d4312648e2ee80bdee']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-17T08:46:02.000Z"
+    },
+    {
+      "created": "2026-06-17T08:46:02.000Z",
+      "description": "",
+      "id": "indicator--1e1926e4-44ba-47f9-8748-9fe13a4e0f3e",
+      "labels": [],
+      "modified": "2026-06-17T08:46:02.000Z",
+      "name": "OTX pulse_name=New APT-Q-27 sample spotted",
+      "pattern": "[file:hashes.MD5 = 'c0aca5dfbbfcb1c9796b3d974b1ee78b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-17T08:46:02.000Z"
+    },
+    {
+      "created": "2026-06-17T08:46:02.000Z",
+      "description": "",
+      "id": "indicator--a46431c3-d261-4cf1-b98f-1346c18663d3",
+      "labels": [],
+      "modified": "2026-06-17T08:46:02.000Z",
+      "name": "OTX pulse_name=New APT-Q-27 sample spotted",
+      "pattern": "[url:value = 'http://api.keensie.com:5198/']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-17T08:46:02.000Z"
+    },
+    {
+      "created": "2026-06-17T08:46:02.000Z",
+      "description": "",
+      "id": "indicator--0227015d-7e8c-4140-a455-db7f36518bd8",
+      "labels": [],
+      "modified": "2026-06-17T08:46:02.000Z",
+      "name": "OTX pulse_name=New APT-Q-27 sample spotted",
+      "pattern": "[domain-name:value = 'api.keensie.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-17T08:46:02.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-06-17T08:46:02.049Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--3ac7614b-c1b5-4891-a89f-998efa815f93",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-06-17T08:46:02.049Z",
+      "name": "APT-Q-27",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

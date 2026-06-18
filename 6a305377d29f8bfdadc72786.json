@@ -1,0 +1,233 @@
+{
+  "id": "bundle--97ca0710-99d3-4e59-9a7a-b9276ab13816",
+  "objects": [
+    {
+      "created": "2026-06-15T19:33:11.979Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A sophisticated espionage campaign attributed to UNC6508, a China-nexus threat actor, targeted North American academic, medical, and military research institutions for over a year. The adversary exploited REDCap servers, deployed custom INFINITERED malware to harvest credentials, and maintained persistent access through trojanized legitimate files that survived software upgrades. After remaining undetected for more than a year, the threat actor pivoted to administrative accounts and created malicious content compliance rules to silently exfiltrate emails containing defense intelligence, Indo-Pacific command operations, artificial intelligence research, uncrewed vehicle systems, cyber programs, and medical research data. The operation employed sophisticated techniques including obfuscation networks routing through US-based infrastructure, compromised routers, and dedicated exfiltration accounts, demonstrating advanced operational security aligned with strategic intelligence collection requirements.",
+      "id": "report--97ca0710-99d3-4e59-9a7a-b9276ab13816",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-06-16T11:24:27.783Z",
+      "name": "Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--d8ce00c0-edb3-4f12-a37c-cfb7ad7f4e12",
+        "indicator--bb21459f-3c50-4b30-a5d4-f190ed88fa62",
+        "indicator--f26404ad-6bd6-4ca1-8ee2-4e324c2720d9",
+        "indicator--eb04020a-c594-48aa-a7e4-1c58ac88bf01",
+        "indicator--84bc1e88-3c34-4b81-89bc-15001d70629c",
+        "indicator--77e3dfb2-00ac-42da-8c6a-7c2d7e40588a",
+        "indicator--16c10f4b-e472-4d8b-b15d-b6836ed5a24d",
+        "indicator--d21d445f-c01d-40c8-ba51-39fccc48579d",
+        "threat-actor--ee6809d6-8c21-4aea-a8f8-77ff1e670bd3"
+      ],
+      "published": "2026-06-15T19:33:11.979Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-06-15T19:33:11.979Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-06-15T19:33:11.979Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--d8ce00c0-edb3-4f12-a37c-cfb7ad7f4e12",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = '4efbef69eb3b09bacff892d6a55778d07c418e7f15eba3cf1245e8cdfd8dda0b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--bb21459f-3c50-4b30-a5d4-f190ed88fa62",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = '51a57bfc9ed3eb6451c1c289607814d59e1698c666fb97ac5f694c398f23d045']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--f26404ad-6bd6-4ca1-8ee2-4e324c2720d9",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = '58bb25777e0aa86bcd2125101e0bca4e8732b03d91bd8d2f205b446a2a8d5c86']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--eb04020a-c594-48aa-a7e4-1c58ac88bf01",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = '8f0158855a656b629ca76ebca565f18bc25563ded34b65d6771632c20edb68ec']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--84bc1e88-3c34-4b81-89bc-15001d70629c",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = 'ba6b73b0ca0dc7f86b3b397893ac32d729fd53f9df20643288f141f29d020af7']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--77e3dfb2-00ac-42da-8c6a-7c2d7e40588a",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = 'c1ac43d23f89d41eb4ff131678ab562ab2cfed9aa334b13767ef141d303b0e5b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--16c10f4b-e472-4d8b-b15d-b6836ed5a24d",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[file:hashes.'SHA-256' = 'db65c1b9f9e4cb4d729f45ad4b6fcf3e277caf9eb4c875425dec93fd883f9136']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z"
+    },
+    {
+      "created": "2026-06-15T19:33:12.000Z",
+      "description": "",
+      "id": "indicator--d21d445f-c01d-40c8-ba51-39fccc48579d",
+      "labels": [],
+      "modified": "2026-06-15T19:33:12.000Z",
+      "name": "OTX pulse_name=Public and Private Medical Community Targeted by Threat Actor Pursuing Artificial Intelligence, Cyber, Medical, and National Defense Research",
+      "pattern": "[ipv4-addr:value = '23.169.65.49']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-06-15T19:33:12.000Z",
+      "valid_until": "2026-07-15T19:00:00.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-06-15T19:33:11.979Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--ee6809d6-8c21-4aea-a8f8-77ff1e670bd3",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-06-15T19:33:11.979Z",
+      "name": "UNC6508",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
