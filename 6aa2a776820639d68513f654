@@ -1,0 +1,80 @@
+{
+  "id": "bundle--1b8626c8-873a-4ae0-a6dd-1ad66ac405a0",
+  "objects": [
+    {
+      "created": "2026-09-10T12:49:58.502Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Djinn Stealer is a cross-platform information stealer delivered as a second-stage payload by the TaskWeaver Node.js loader. It employs a rules-based collection engine to harvest credentials and configuration data from cloud platforms, source control systems, package registries, infrastructure tooling, AI development assistants, browsers, SSH, and cryptocurrency wallets. The stolen data is archived, encrypted, and exfiltrated to attacker-controlled infrastructure. This threat has been observed following exploitation of the SimpleHelp vulnerability CVE-2026-48558. The stealer executes within a Node.js runtime context and communicates with command-and-control servers using encrypted channels for data exfiltration.",
+      "id": "report--1b8626c8-873a-4ae0-a6dd-1ad66ac405a0",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-10T14:05:24.189Z",
+      "name": "Threat Snapshot: Djinn Stealer",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--9d33975c-8c47-4d84-ad3c-42f9acac57f0",
+        "indicator--1487c8ab-6762-440b-bca1-4af46b2ccef8",
+        "vulnerability--2adf61a7-eeb2-48e0-ada4-d40508f60a30"
+      ],
+      "published": "2026-09-10T12:49:58.502Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-10T12:49:58.502Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-10T12:49:58.502Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-10T12:49:59.000Z",
+      "description": "",
+      "id": "indicator--9d33975c-8c47-4d84-ad3c-42f9acac57f0",
+      "labels": [],
+      "modified": "2026-09-10T12:49:59.000Z",
+      "name": "OTX pulse_name=Threat Snapshot: Djinn Stealer",
+      "pattern": "[file:hashes.'SHA-256' = 'f4a72600a3735c2a4d843875ea61bbb6f935a1af51a81f2fbc992ce11ba94afc']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-10T12:49:59.000Z"
+    },
+    {
+      "created": "2026-09-10T12:49:59.000Z",
+      "description": "",
+      "id": "indicator--1487c8ab-6762-440b-bca1-4af46b2ccef8",
+      "labels": [],
+      "modified": "2026-09-10T12:49:59.000Z",
+      "name": "OTX pulse_name=Threat Snapshot: Djinn Stealer",
+      "pattern": "[ipv4-addr:value = '96.126.130.126']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-10T12:49:59.000Z",
+      "valid_until": "2026-10-10T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-10T12:49:59.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-48558",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--2adf61a7-eeb2-48e0-ada4-d40508f60a30",
+      "modified": "2026-09-10T12:49:59.000Z",
+      "name": "CVE-2026-48558",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

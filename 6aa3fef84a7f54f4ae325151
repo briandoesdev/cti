@@ -1,0 +1,139 @@
+{
+  "id": "bundle--b6093d4a-f69d-4e42-a77f-ff1d91fc4700",
+  "objects": [
+    {
+      "created": "2026-09-11T13:15:36.133Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "LegionLoader malware is being distributed through ClickFix tactics using fake Cloudflare CAPTCHA pages. Two primary distribution methods have been identified: one exploits Korea's Newlywed Hope Town Namu Wiki page with malicious URLs, while the other uses spear phishing emails targeting specific companies disguised as internal business system account issuance instructions. When users access these malicious URLs, they are redirected to fake CAPTCHA pages that trick them into executing PowerShell commands, which download and execute LegionLoader. The malware sequentially decrypts encrypted shellcode and PE files, evaluates the infection environment through display device checks and ASN verification, then executes backdoor malware capable of running various payloads including PE files, shellcode, PowerShell scripts, and MSI files. It also steals Chrome browser credentials and profile information based on C2 server commands.",
+      "id": "report--b6093d4a-f69d-4e42-a77f-ff1d91fc4700",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-11T14:18:36.483Z",
+      "name": "Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--0ee5b7dd-e32f-4595-bf29-fba035cad65b",
+        "indicator--fcc83d6b-37c0-4374-b1da-9ce9c63f0f39",
+        "indicator--de3c28a1-8a39-4176-a5d7-656c1e681013",
+        "indicator--577e73f8-bb1f-432b-913f-4c1ecda22f02",
+        "indicator--c0c44856-145f-41e2-80cf-923f0ac8b714",
+        "indicator--a567be74-c607-4fd3-8b0d-67e22dd12b54",
+        "indicator--691bced1-d17d-4ce1-977c-b6afe7699c3a"
+      ],
+      "published": "2026-09-11T13:15:36.133Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-11T13:15:36.133Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-11T13:15:36.133Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--0ee5b7dd-e32f-4595-bf29-fba035cad65b",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[file:hashes.MD5 = '0128a4b78aab83796042118ecb3e46e0']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--fcc83d6b-37c0-4374-b1da-9ce9c63f0f39",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[file:hashes.MD5 = '27745ec8bde201e771e3f4069e887cad']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--de3c28a1-8a39-4176-a5d7-656c1e681013",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[file:hashes.MD5 = '685b6822b0c66f4f18496eb6ce24f984']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--577e73f8-bb1f-432b-913f-4c1ecda22f02",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[file:hashes.MD5 = '8467ca57bdf6e6e94ca4e1484628b1aa']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--c0c44856-145f-41e2-80cf-923f0ac8b714",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[file:hashes.MD5 = 'c4debc1b25ab67f094676ddc3195fa41']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--a567be74-c607-4fd3-8b0d-67e22dd12b54",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[domain-name:value = 'dallasbackstage.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    },
+    {
+      "created": "2026-09-11T13:15:36.000Z",
+      "description": "",
+      "id": "indicator--691bced1-d17d-4ce1-977c-b6afe7699c3a",
+      "labels": [],
+      "modified": "2026-09-11T13:15:36.000Z",
+      "name": "OTX pulse_name=Beware of the LegionLoader malware being distributed via the ClickFix method",
+      "pattern": "[domain-name:value = 'gemscocl.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T13:15:36.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
