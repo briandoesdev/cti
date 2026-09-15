@@ -1,0 +1,289 @@
+{
+  "id": "bundle--a0a96ddd-383e-4ebc-bf58-541a464824ad",
+  "objects": [
+    {
+      "created": "2026-09-11T17:55:38.561Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "KATARU is an IoT malware variant discovered in August 2026 through Telnet credential brute-forcing against a honeypot from Vietnam. While maintaining traditional Mirai-style botnet capabilities, it distinguishes itself through an extensive feature set including multiple Linux local privilege escalation exploits, comprehensive persistence mechanisms across Linux and embedded platforms, encrypted C2 communications using X25519 and ChaCha20-Poly1305, anti-analysis techniques, and decoy traffic generation. Implementation artifacts strongly suggest AI-assisted development, evidenced by architecture-mismatched x86 shellcode in ARM binaries, RFC test vectors as configuration values, and untested cross-platform persistence logic. The malware attempts various privilege escalation paths through system misconfigurations and public exploits, establishes persistence across numerous startup mechanisms, and supports multiple DDoS attack vectors alongside SSH brute-forcing capabilities.",
+      "id": "report--a0a96ddd-383e-4ebc-bf58-541a464824ad",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-14T10:32:06.888Z",
+      "name": "KATARU: IoT Malware Adopts Public LPE Exploits",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--aefb8396-a7a7-4ce9-84b6-e595f281e7b0",
+        "indicator--bb131a3a-db20-489e-b9ff-25ad641866c5",
+        "indicator--58df6c44-357c-4971-a2d8-5f9cd36d2cd2",
+        "indicator--0701d532-64ec-478f-ba99-223b9630dace",
+        "indicator--58e08267-c18e-40c3-b924-438a50a4fdc4",
+        "indicator--1254515d-36bb-417d-9c68-b2be6916d624",
+        "indicator--5ebaec38-9d9a-4d9d-8446-bf31158622a9",
+        "indicator--b8542e3d-11e7-4694-bdbb-ae38cdc5f411",
+        "indicator--ca6ab60a-c023-4d6a-9a65-ca850a957df1",
+        "indicator--a19c6525-47e3-4b90-bb1a-2498e42515f1",
+        "indicator--d0882c32-e2e0-4886-b615-9b29ead55b96",
+        "indicator--58dba036-466f-478e-80aa-f473aa202a0d",
+        "indicator--073e6029-d336-4d22-bda5-21d863506e9c",
+        "indicator--073e6029-d336-4d22-bda5-21d863506e9c",
+        "vulnerability--de084032-ff13-4f1a-90d6-870af67179ef",
+        "vulnerability--07db2ca0-3896-4da6-9641-8a98a003cffc",
+        "vulnerability--df745bb9-028a-421f-92c8-22eb551610e8"
+      ],
+      "published": "2026-09-11T17:55:38.561Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-11T17:55:38.561Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-11T17:55:38.561Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--aefb8396-a7a7-4ce9-84b6-e595f281e7b0",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.MD5 = '3bb6cd6fda610f65fd05741e20306f59']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--bb131a3a-db20-489e-b9ff-25ad641866c5",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.MD5 = '92bd261aab30589e89ac0e77beeadddd']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--58df6c44-357c-4971-a2d8-5f9cd36d2cd2",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.MD5 = '9d754cdf176c21649645444b56cb0e0e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--0701d532-64ec-478f-ba99-223b9630dace",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-1' = '2fa81859fc4ff50f43ff16f5cee544f6e84cf5af']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--58e08267-c18e-40c3-b924-438a50a4fdc4",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-1' = '7105b13258702a2d55c8a7a0f100bbe25891e54f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--1254515d-36bb-417d-9c68-b2be6916d624",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-1' = 'ddd07abb4c1077a6b6e54d61a8f6026360ac6379']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--5ebaec38-9d9a-4d9d-8446-bf31158622a9",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-256' = '13382c16e2401b07451577b46e634b8031ec254d98b876e59692b5fa22abc1d4']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--b8542e3d-11e7-4694-bdbb-ae38cdc5f411",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-256' = '6fbae3505ae0d638b820165c572d548ce92dda71e82dc47e8efe13f30617f35f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--ca6ab60a-c023-4d6a-9a65-ca850a957df1",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-256' = '9d7cd4948a1fcbaeadc425752fce9a933bd6fc41eeede030dffd7b99b3bc51d5']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--a19c6525-47e3-4b90-bb1a-2498e42515f1",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-256' = '9d87e6615c810907443ebd5e915f3b35099c3b5c6b6c684637138a7f8ec9cebc']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--d0882c32-e2e0-4886-b615-9b29ead55b96",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-256' = 'cc76bc218627279ecb4d0ce74ad2651e9db9e3e843e35d6569576e056e3a9218']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--58dba036-466f-478e-80aa-f473aa202a0d",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[ipv4-addr:value = '160.191.242.92']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z",
+      "valid_until": "2026-10-11T17:00:00.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "description": "",
+      "id": "indicator--073e6029-d336-4d22-bda5-21d863506e9c",
+      "labels": [],
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "[file:hashes.'SHA-1' = '77c6547ba3f5769222b0c91d035abd540f42bf01']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-11T17:55:39.000Z"
+    },
+    {
+      "created": "2026-09-14T10:29:32.000Z",
+      "description": "IOT_DDOS_KATARU_sample / KATARU modern Mirai variant",
+      "id": "indicator--073e6029-d336-4d22-bda5-21d863506e9c",
+      "labels": [],
+      "modified": "2026-09-14T10:29:32.000Z",
+      "name": "OTX pulse_name=KATARU: IoT Malware Adopts Public LPE Exploits",
+      "pattern": "rule IOT_DDOS_KATARU_sample\n\n{\n\n       meta:\n\n               name = \"KATARU - DDOS\"\n\n               description = \"KATARU modern Mirai variant\"\n\n               author = \"Nozomi Networks Labs\"\n\n               hash1 = \"9d87e6615c810907443ebd5e915f3b35099c3b5c6b6c684637138a7f8ec9cebc\"\n\n               hash2 = \"6fbae3505ae0d638b820165c572d548ce92dda71e82dc47e8efe13f30617f35f\"\n\n               hash3 = \"13382c16e2401b07451577b46e634b8031ec254d98b876e59692b5fa22abc1d4\"\n\n\n       strings:\n\n               $kataru = \"KATARU\\x00\"\n\n               $bothash = \".bothash\"\n\n               $network_dispatch = \"network-dispatch\"\n\n               $kwork_0 = \"[jbd2/dm0-8]\"\n\n               $kwork_1 = \"[kworker/u:2]\"\n\n               $kwork_2 = \"[kworker/u:1]\"\n\n               $kwork_3 = \"[kworker/2:1]\"\n\n               $kwork_4 = \"[kworker/1:1]\"\n\n               $kwork_5 = \"[kworker/0:1]\"\n\n               $kwork_6 = \"[kblockd/1]\"\n\n               $kwork_7 = \"[kworker/u:0]\"\n\n               $kwork_8 = \"[kworker/3:0]\"\n\n               $kwork_9 = \"[kworker/2:0]\"\n\n               $kwork_10 = \"[kworker/1:0]\"\n\n               $kwork_11 = \"[kworker/0:0]\"\n\n               $kwork_12 = \"[kthrotld/0]\"\n\n               $kwork_13 = \"[kblockd/0]\"\n\n               $str_0 = \"TracerPid:\"\n\n               $str_1 = \"/proc/self/status\"\n\n               $str_2 = \"/tmp/.cg_escape.sh\"\n\n               $str_3 = \"/sys/fs/cgroup/memory/release_agent\"\n\n               $str_4 = \"[getent passwd root] %s\"\n\n               $str_5 = \"id; whoami; cat /etc/shadow | head -2; exit\"\n\n               $cnc_0 = \"POST /api/v1/beacon\"\n\n               $cnc_1 = \"X-Bot-Id\"\n\n               $cnc_2 = \"X-Campaign\"\n\n               $cnc_3 = \"X-Arch\"\n\n               $cnc_4 = \"NICK bot-%s\"\n\n               $cnc_5 = \"USER %s 8 * :%s\"\n\n               $cnc_6 = \"JOIN #%s\"\n\n               $cnc_7 = \"PRIVMSG #%s :HTTPFLOOD ready\"\n\n               $cnc_8 = \"eyJhbGciOiJIUzI1NiJ9.decoy.token\"\n\n               $cnc_9 = \"{\\\"id\\\":\\\"%s\\\",\\\"cmp\\\":\\\"%s\\\",\\\"stage\\\":\\\"beacon\\\",\\\"uptime\\\":%u,\\\"token\\\":\"\n\n\n       condition:\n\n               uint32(0) == 0x464c457f and\n\n               filesize < 1MB and\n\n               (\n\n                       (\n\n                               any of ($bothash, $network_dispatch, $kataru) and\n\n                               (\n\n                                       2 of ($str_*) and\n\n                                       2 of ($cnc_*)\n\n                               )\n\n                       ) or\n\n                       (\n\n                               #network_dispatch > 20 and\n\n                               (\n\n                                       6 of ($kwork_*) or\n\n                                       2 of ($str_*) or\n\n                                       2 of ($cnc_*)\n\n                               )\n\n                       )\n\n               )\n\n}",
+      "pattern_type": "yara",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T10:29:32.000Z"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-31431",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--de084032-ff13-4f1a-90d6-870af67179ef",
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "CVE-2026-31431",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-43284",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--07db2ca0-3896-4da6-9641-8a98a003cffc",
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "CVE-2026-43284",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-11T17:55:39.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-46300",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--df745bb9-028a-421f-92c8-22eb551610e8",
+      "modified": "2026-09-11T17:55:39.000Z",
+      "name": "CVE-2026-46300",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

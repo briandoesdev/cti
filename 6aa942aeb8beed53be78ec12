@@ -1,0 +1,247 @@
+{
+  "id": "bundle--b6372ba4-b523-40a2-bde8-a662be08ca46",
+  "objects": [
+    {
+      "created": "2026-09-15T13:05:50.968Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A Chinese-speaking threat actor tracked as Red Heron rapidly weaponized CVE-2026-60004, a critical Gitea remote code execution vulnerability, within days of public disclosure in July 2026. The actor scanned 1,386 Gitea instances across seven countries, successfully compromising organizations in Canada, Argentina, Taiwan, the United States, and Sri Lanka. Activities included source code theft, credential collection, SSH persistence, and lateral movement, with one case escalating from a vulnerable Gitea server to root access across a three-node Proxmox cluster. An exposed staging server revealed targeting taxonomies using Simplified Chinese labels covering defense, elections, energy, aerospace, telecommunications, and government sectors. The campaign deployed JITTERLY, a C++ Linux implant with 30+ post-exploitation commands, embedding SIXZUT, a previously undocumented LD_PRELOAD rootkit capable of hiding files, processes, and network connections while protecting the implant from termination.",
+      "id": "report--b6372ba4-b523-40a2-bde8-a662be08ca46",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-15T14:13:06.801Z",
+      "name": "Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--1cc9caba-6cc4-4694-b150-acdde2eafdd1",
+        "indicator--30f0b350-8b9c-4f31-888e-932af2ed639b",
+        "indicator--f641563d-1211-4733-b9d1-624d6fabb895",
+        "indicator--7e8370da-577b-4d5f-9a64-644bf0395b23",
+        "indicator--8738ed56-907f-431a-a8da-ca229188689e",
+        "indicator--0191ff98-812d-48b9-aa44-5633dd042cda",
+        "indicator--56850a41-44c8-4518-be23-a608cd080c16",
+        "indicator--9beb4aa7-8ef0-4395-bea1-a0f585859787",
+        "threat-actor--6c74bc74-ee26-4944-99fd-1ce13b551dd3",
+        "vulnerability--0c20bb3c-9613-4d02-a96f-590323b7c8ef"
+      ],
+      "published": "2026-09-15T13:05:50.968Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-15T13:05:50.968Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-15T13:05:50.968Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--1cc9caba-6cc4-4694-b150-acdde2eafdd1",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[file:hashes.MD5 = '3a1e96289832518bff2feeb868bc61a4']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--30f0b350-8b9c-4f31-888e-932af2ed639b",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[file:hashes.MD5 = '88264a49750b3280e63894fb7445a9c2']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--f641563d-1211-4733-b9d1-624d6fabb895",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[file:hashes.'SHA-256' = '28b132ad55bd310bb5cf3ddb4ace580529ad735204a48cf388830d9039843d8e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--7e8370da-577b-4d5f-9a64-644bf0395b23",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[file:hashes.'SHA-256' = 'b441f793c87e54cb7e3f7205e25442aa19920d325cb6af41d2afdc8a0b5cf54f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--8738ed56-907f-431a-a8da-ca229188689e",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[url:value = 'https://gitea.redacted.com.ar/api/v1/metrics?k=[auth']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--0191ff98-812d-48b9-aa44-5633dd042cda",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[domain-name:value = 'xcyoibfhuufz.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--56850a41-44c8-4518-be23-a608cd080c16",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[domain-name:value = 'gitea.redacted.com.ar']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "description": "",
+      "id": "indicator--9beb4aa7-8ef0-4395-bea1-a0f585859787",
+      "labels": [],
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "OTX pulse_name=Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
+      "pattern": "[domain-name:value = 's2.981666.xyz']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-15T13:05:51.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-15T13:05:50.968Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--6c74bc74-ee26-4944-99fd-1ce13b551dd3",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-15T13:05:50.968Z",
+      "name": "Red Heron",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    },
+    {
+      "created": "2026-09-15T13:05:51.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-60004",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--0c20bb3c-9613-4d02-a96f-590323b7c8ef",
+      "modified": "2026-09-15T13:05:51.000Z",
+      "name": "CVE-2026-60004",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

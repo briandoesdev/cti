@@ -1,0 +1,188 @@
+{
+  "id": "bundle--4d67d3bc-c50c-498e-93b3-c76be128145a",
+  "objects": [
+    {
+      "created": "2026-09-14T19:47:14.699Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "An exposed directory on a Thai server revealed an active intrusion campaign targeting 3BB (Triple T Broadband), one of Thailand's largest broadband providers. The attacker exploited CVE-2024-21762 in a FortiGate 60F SSL-VPN appliance to gain initial access, then deployed MeshCentral remote management software for persistent command-and-control. The operation involved extensive reconnaissance, credential harvesting targeting RADIUS authentication databases, privilege escalation using PwnKit and Dirty COW exploits, lateral movement via SSH brute-forcing across 55+ internal hosts, and anti-forensic cleanup procedures. Multiple devices were already enrolled under attacker control at discovery, with additional targeting of Jasmine International infrastructure. The attacker's toolkit included web application exploitation scripts, database credential extraction tools, and persistence mechanisms designed to maintain long-term access to subscriber authentication systems.",
+      "id": "report--4d67d3bc-c50c-498e-93b3-c76be128145a",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-15T11:35:13.868Z",
+      "name": "Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--786f9d4e-add8-4c1c-9c19-06bfe6686113",
+        "indicator--71745755-2313-4ab9-8ea0-65622ae47255",
+        "indicator--051d1d29-6d7a-4254-af96-b02154a0d90c",
+        "indicator--406bc666-af4b-443a-bad3-09a3e7412488",
+        "indicator--c845f225-c617-4b9e-9ace-bc61cfd88391",
+        "indicator--2c8e5e0b-05d5-46e4-add1-1c2a1c20629c",
+        "indicator--65cadf01-8a08-43f6-bde8-391b24aaffd1",
+        "indicator--6e97f8c9-2696-4cd0-8ac3-dd18fb40f406",
+        "indicator--a290637f-fe78-4f1e-9b58-b7a9137130a2",
+        "vulnerability--8283b2b0-5f19-4f5f-a311-d1ce316ae976"
+      ],
+      "published": "2026-09-14T19:47:14.699Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-14T19:47:14.699Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-14T19:47:14.699Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--786f9d4e-add8-4c1c-9c19-06bfe6686113",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[ipv4-addr:value = '110.164.129.67']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z",
+      "valid_until": "2026-10-14T19:00:00.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--71745755-2313-4ab9-8ea0-65622ae47255",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[ipv4-addr:value = '110.164.192.228']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z",
+      "valid_until": "2026-10-14T19:00:00.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--051d1d29-6d7a-4254-af96-b02154a0d90c",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[ipv4-addr:value = '110.164.58.195']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z",
+      "valid_until": "2026-10-14T19:00:00.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--406bc666-af4b-443a-bad3-09a3e7412488",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[ipv4-addr:value = '92.63.180.133']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z",
+      "valid_until": "2026-10-14T19:00:00.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--c845f225-c617-4b9e-9ace-bc61cfd88391",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[domain-name:value = 'agent.3bb.co.th']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--2c8e5e0b-05d5-46e4-add1-1c2a1c20629c",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[domain-name:value = 'ccs.jasmine.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--65cadf01-8a08-43f6-bde8-391b24aaffd1",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[domain-name:value = 'mail.3bb.co.th']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--6e97f8c9-2696-4cd0-8ac3-dd18fb40f406",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[domain-name:value = 'openvpn.jasmine.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "description": "",
+      "id": "indicator--a290637f-fe78-4f1e-9b58-b7a9137130a2",
+      "labels": [],
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "OTX pulse_name=Thai Broadband Provider Targeted via FortiGate SSL-VPN and MeshCentral Persistence",
+      "pattern": "[domain-name:value = 'www.ayuthayatech.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-14T19:47:15.000Z"
+    },
+    {
+      "created": "2026-09-14T19:47:15.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2024-21762",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--8283b2b0-5f19-4f5f-a311-d1ce316ae976",
+      "modified": "2026-09-14T19:47:15.000Z",
+      "name": "CVE-2024-21762",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
