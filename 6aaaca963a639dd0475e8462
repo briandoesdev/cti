@@ -1,0 +1,408 @@
+{
+  "id": "bundle--532aeb4c-4107-4e92-82f7-e344a7ee589d",
+  "objects": [
+    {
+      "created": "2026-09-16T16:57:58.016Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "In August 2026, the Pakistan-nexus threat actor APT36 launched Operation RapidRust, targeting government and defense organizations in India and Afghanistan with an updated arsenal of custom tools. The campaign introduced RUSTYSHADE, a Rust-based backdoor leveraging private GitHub repositories for command-and-control with AES-256-GCM encryption. Additional tools included RUSTYMOVE for USB-based lateral movement to air-gapped networks, PSNATCH and BASHNATCH for file exfiltration from Windows and Linux systems respectively. The attackers registered typosquatted domains impersonating Indian news outlets to stage malicious PowerShell scripts. Post-compromise activities revealed systematic network reconnaissance, credential harvesting, and lateral movement attempts, with operations conducted exclusively on weekdays between 4:00-11:00 UTC, demonstrating disciplined operational security and sustained targeting of South Asian government infrastructure.",
+      "id": "report--532aeb4c-4107-4e92-82f7-e344a7ee589d",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-17T10:30:11.464Z",
+      "name": "Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--fcd796b2-aca1-4a9d-b61f-98fd733468bf",
+        "indicator--f3749522-e885-457f-ad27-9119c4e60674",
+        "indicator--ff631ebd-cf9c-46f6-8f80-7744f4f574cd",
+        "indicator--8ba5f141-2a5a-443f-a39e-90777bcea186",
+        "indicator--ce4f5306-e699-4591-a320-64acc751fd8b",
+        "indicator--dded8ab7-3be9-4782-9bb7-cc065fa8a83c",
+        "indicator--d12a2583-121a-49d4-9eb0-024fdb06d6f2",
+        "indicator--b0765665-651b-4cc1-b82f-546410a5fb50",
+        "indicator--1ee36c9a-0b00-4b90-b706-bce195ffc2e1",
+        "indicator--b07977f9-fa9f-4445-bf3c-a1051c4d08ac",
+        "indicator--1ab0904a-aa32-4ee9-9fdd-b1cc86dea33f",
+        "indicator--58199346-c7d8-4b81-8900-4a15d290387f",
+        "indicator--13fd8115-2fd4-44a3-a1bd-b8d8953cad3d",
+        "indicator--da1dabd0-c980-4ff4-8d45-d7fc63a8035e",
+        "indicator--028996de-5cf4-4e7f-a62c-d21e9bb0ead4",
+        "indicator--0c08edf9-3567-4e16-bfe2-26f86085beef",
+        "indicator--e55e9c54-0ebb-435e-b538-800d1fc115e7",
+        "indicator--a64594ff-e10b-497d-894c-7160475b7342",
+        "indicator--a59e7cd1-1702-4f71-804a-6c9eb91c93fb",
+        "indicator--8a2d4a59-b348-44ad-8f62-b19094794402",
+        "threat-actor--8c4f2396-daf8-43bf-a913-1cb736553137"
+      ],
+      "published": "2026-09-16T16:57:58.016Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-16T16:57:58.016Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-16T16:57:58.016Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--fcd796b2-aca1-4a9d-b61f-98fd733468bf",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.MD5 = '40a75f87f1e52c33df9ca733aaf8ebbb']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--f3749522-e885-457f-ad27-9119c4e60674",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.MD5 = 'aade06ec611d69f1553035f22356ccf4']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--ff631ebd-cf9c-46f6-8f80-7744f4f574cd",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.MD5 = 'ae77f1834ccde53258bc27a779102af2']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--8ba5f141-2a5a-443f-a39e-90777bcea186",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.MD5 = 'f16f507a8ed515663a4f07050cd97a74']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--ce4f5306-e699-4591-a320-64acc751fd8b",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-1' = '00aff1a72c5d5635ab36ce2eb370718a7f0557a0']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--dded8ab7-3be9-4782-9bb7-cc065fa8a83c",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-1' = '00e1cc0fb1355c196c069791a02b4a5f3b57ae94']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--d12a2583-121a-49d4-9eb0-024fdb06d6f2",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-1' = '761ccb15af1c3fe6e4365ddf65578966e4c84fc9']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--b0765665-651b-4cc1-b82f-546410a5fb50",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-1' = 'ad4afe86a835bb2f7768862d358ebd8324c05902']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--1ee36c9a-0b00-4b90-b706-bce195ffc2e1",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-256' = '05bbeea42f481a3dd1b3f670aba481f7c5c8e897ef321d65188317be5a65a4d7']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--b07977f9-fa9f-4445-bf3c-a1051c4d08ac",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-256' = '52d07b3ef0c5f27d082551d51027de452682e1fbd5bb38a897ea4b31bd387523']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--1ab0904a-aa32-4ee9-9fdd-b1cc86dea33f",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-256' = '70fc6cba3c2021889fb4093d0221dc6925818666df25718a630c562cac18da31']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--58199346-c7d8-4b81-8900-4a15d290387f",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[file:hashes.'SHA-256' = '80fdde0dafa450ae33937ccef752b46666da567926b2f39b37e02e77f9d6a92e']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--13fd8115-2fd4-44a3-a1bd-b8d8953cad3d",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[url:value = 'http://indiatodays.org/pv']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--da1dabd0-c980-4ff4-8d45-d7fc63a8035e",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[url:value = 'http://theprints.org/drivefolder']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--028996de-5cf4-4e7f-a62c-d21e9bb0ead4",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[url:value = 'http://theprints.org/gsheets']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--0c08edf9-3567-4e16-bfe2-26f86085beef",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[url:value = 'http://theprints.org/mau']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--e55e9c54-0ebb-435e-b538-800d1fc115e7",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[url:value = 'http://theprints.org/msheets']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--a64594ff-e10b-497d-894c-7160475b7342",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[domain-name:value = 'indiatodays.org']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--a59e7cd1-1702-4f71-804a-6c9eb91c93fb",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[domain-name:value = 'officialinfo.org']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "created": "2026-09-16T16:57:58.000Z",
+      "description": "",
+      "id": "indicator--8a2d4a59-b348-44ad-8f62-b19094794402",
+      "labels": [],
+      "modified": "2026-09-16T16:57:58.000Z",
+      "name": "OTX pulse_name=Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
+      "pattern": "[domain-name:value = 'theprints.org']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T16:57:58.000Z"
+    },
+    {
+      "aliases": [
+        "C-Major",
+        "Transparent Tribe",
+        "Mythic Leopard",
+        "ProjectM",
+        "APT36",
+        "APT 36",
+        "TMP.Lapis",
+        "Green Havildar",
+        "COPPER FIELDSTONE"
+      ],
+      "created": "2026-09-16T16:57:58.016Z",
+      "description": [
+        "Group targeting Indian Army or related assets in India, as well as activists and civil society in Pakistan. Attribution to a Pakistani connection has been made by TrendMicro and others."
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://documents.trendmicro.com/assets/pdf/Indian-military-personnel-targeted-by-information-theft-campaign-cmajor.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.proofpoint.com/sites/default/files/proofpoint-operation-transparent-tribe-threat-insight-en.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.amnesty.org/en/documents/asa33/8366/2018/en/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.crowdstrike.com/blog/adversary-of-the-month-for-may/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://unit42.paloaltonetworks.com/unit42-projectm-link-found-between-pakistani-actor-and-operation-transparent-tribe"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://mkd-cirt.mk/wp-content/uploads/2018/08/20181009_3_1_M-Trends2018-May-2018-compressed.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://nciipc.gov.in/documents/NCIIPC_Newsletter_July18.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://cysinfo.com/cyber-attack-targeting-cbi-and-possibly-indian-army-officials"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://s.tencent.com/research/report/669.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2016/06/apt_group_sends_spea.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.secureworks.com/research/threat-profiles/copper-fieldstone"
+          }
+        ]
+      ],
+      "id": "threat-actor--8c4f2396-daf8-43bf-a913-1cb736553137",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-16T16:57:58.016Z",
+      "name": "Operation C-Major",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

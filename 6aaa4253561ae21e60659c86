@@ -1,0 +1,108 @@
+{
+  "id": "bundle--266fa46c-84b3-4d21-b2ba-6f6a7f98eba2",
+  "objects": [
+    {
+      "created": "2026-09-16T07:16:35.438Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "In July 2026, IIJ discovered and analyzed an unknown .NET-based malicious tool hosted on a public directory. This tool, named PIVOTPIPE, exhibits functionality similar to Cobalt Strike Beacon, communicating with C2 servers using configurations close to default profiles and supporting numerous C2 commands. However, PIVOTPIPE differs from official Cobalt Strike Beacon through unique implementations including detection evasion code, custom loaders, and obfuscated strings. The tool consists of two components: a loader and RAT module. The loader implements AMSI bypass, indirect syscalls, and sleep masking for EDR evasion. PIVOTPIPE supports TCP Beacon and SMB Beacon functionality for peer-to-peer communication through compromised hosts. Debug artifacts suggest the tool was still under development at the time of discovery, indicating potential future enhancements.",
+      "id": "report--266fa46c-84b3-4d21-b2ba-6f6a7f98eba2",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-16T12:16:00.928Z",
+      "name": "PIVOTPIPE: A New .NET-based Unofficial Beacon Payload",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--c2398bee-c074-4d3d-9277-f0ddc805d59f",
+        "indicator--d2164f95-5f05-4d43-83eb-ea84eca62852",
+        "indicator--4e05e506-f31f-47f3-b882-aef0b42e8fdc",
+        "indicator--fdd72eb0-63bb-439c-af92-77525b159c66",
+        "indicator--fdd72eb0-63bb-439c-af92-77525b159c66"
+      ],
+      "published": "2026-09-16T07:16:35.438Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-16T07:16:35.438Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-16T07:16:35.438Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-16T07:16:36.000Z",
+      "description": "",
+      "id": "indicator--c2398bee-c074-4d3d-9277-f0ddc805d59f",
+      "labels": [],
+      "modified": "2026-09-16T07:16:36.000Z",
+      "name": "OTX pulse_name=PIVOTPIPE: A New .NET-based Unofficial Beacon Payload",
+      "pattern": "[file:hashes.'SHA-256' = '715558e0ad32401c477d01412cc72fd07dc4ef6e122b6a730ba4b0a88a971677']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T07:16:36.000Z"
+    },
+    {
+      "created": "2026-09-16T07:16:36.000Z",
+      "description": "",
+      "id": "indicator--d2164f95-5f05-4d43-83eb-ea84eca62852",
+      "labels": [],
+      "modified": "2026-09-16T07:16:36.000Z",
+      "name": "OTX pulse_name=PIVOTPIPE: A New .NET-based Unofficial Beacon Payload",
+      "pattern": "[file:hashes.'SHA-256' = 'ad9a03f3ea93c1a0a350f73b4ada485ce444f2352ea11eea05c87f075be80cf7']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T07:16:36.000Z"
+    },
+    {
+      "created": "2026-09-16T07:16:36.000Z",
+      "description": "",
+      "id": "indicator--4e05e506-f31f-47f3-b882-aef0b42e8fdc",
+      "labels": [],
+      "modified": "2026-09-16T07:16:36.000Z",
+      "name": "OTX pulse_name=PIVOTPIPE: A New .NET-based Unofficial Beacon Payload",
+      "pattern": "[file:hashes.'SHA-256' = 'feeb5cae714d0d35f68ad1d1b29dccec0bdcc58ac076869559db53f6cb8137e8']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T07:16:36.000Z"
+    },
+    {
+      "created": "2026-09-16T07:16:36.000Z",
+      "description": "",
+      "id": "indicator--fdd72eb0-63bb-439c-af92-77525b159c66",
+      "labels": [],
+      "modified": "2026-09-16T07:16:36.000Z",
+      "name": "OTX pulse_name=PIVOTPIPE: A New .NET-based Unofficial Beacon Payload",
+      "pattern": "[file:hashes.'SHA-1' = '9c20927c77efe4119dc46fabf1a6cffebf0acc63']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T07:16:36.000Z"
+    },
+    {
+      "created": "2026-09-16T10:58:57.000Z",
+      "description": "PIVOTPIPE_LDR / Detects PIVOTPIPE Loader Payload",
+      "id": "indicator--fdd72eb0-63bb-439c-af92-77525b159c66",
+      "labels": [],
+      "modified": "2026-09-16T10:58:57.000Z",
+      "name": "OTX pulse_name=PIVOTPIPE: A New .NET-based Unofficial Beacon Payload",
+      "pattern": "rule PIVOTPIPE_LDR {\n    meta:\n      description = \"Detects PIVOTPIPE Loader Payload\"\n      author = \"Internet Initiative Japan Inc.\"\n      hash1 = \"AD9A03F3EA93C1A0A350F73B4ADA485CE444F2352EA11EEA05C87F075BE80CF7\"\n      hash2 = \"FEEB5CAE714D0D35F68AD1D1B29DCCEC0BDCC58AC076869559DB53F6CB8137E8\"\n      hash3 = \"715558E0AD32401C477D01412CC72FD07DC4EF6E122B6A730BA4B0A88A971677\"\n\n    strings:\n        $magic = \"NBPK1\"\n\t\t\n        $path0 = \"C:\\\\WINDOWS\\\\Temp\\\\nb_fatal.txt\" ascii wide\n        $path1 = \"C:\\\\WINDOWS\\\\Temp\\\\nb_sleep_dbg.txt\" ascii wide\n        $path2 = \"C:\\\\WINDOWS\\\\Temp\\\\nb_drip_dbg.txt\" ascii wide\n        $path3 = \"C:\\\\WINDOWS\\\\Temp\\\\nb_hook_exports.txt\" ascii wide\n        $path4 = \"C:\\\\WINDOWS\\\\Temp\\\\nb_hello_postex_ok.txt\" ascii wide\n        $path5 = \"C:\\\\WINDOWS\\\\Temp\\\\nb_spawn_rewrite.txt\" ascii wide\n\t\t\n        $devpath0 = \"C:\\\\Users\\\\admin\\\\Desktop\\\\cscs\\\\4.5\\\\payloads\\\\dotnet-4.x\\\\sleeve\\\\postex\\\\hello_postex.dll\" ascii wide\n        $devpath1 = \"C:\\\\Users\\\\admin\\\\Desktop\\\\cscs\\\\4.5\\\\payloads\\\\dotnet-4.x\\\\sleeve\\\\postex\\\\hello.dll.enc\" ascii wide\n\n        $str0 = \"NB_AGENT_BASE\" ascii wide\n        $str1 = \"NB_AGENT_SIZE\" ascii wide\n        $str2 = \"NB_AGENT_MOD\" ascii wide\n        $str3 = \"NB_AGENT_CLR_CORE\" ascii wide\n        $str4 = \"HookGate init failed\" ascii wide\n        $str5 = \"--- postex inject chain (Ghidra D2) ---\" ascii wide\n        $str6 = \"foreign fetch needs pack key arg3 or NB_PACK_KEY\" ascii wide\n        $str7 = \"hello shellcode requires x64\" ascii wide\n\n    condition:\n        $magic and ((3 of ($path*)) or (1 of ($devpath*)) or (3 of ($str*)))\n}",
+      "pattern_type": "yara",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:58:57.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

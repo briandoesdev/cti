@@ -1,0 +1,232 @@
+{
+  "id": "bundle--0f722b91-075e-46ca-ae65-265c709f58c3",
+  "objects": [
+    {
+      "created": "2026-09-16T12:31:14.062Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "The NightEagle APT group (APT-Q-95), active since 2023 and initially targeting Asian organizations, has expanded operations to Russian enterprises. Attackers gain initial access through compromised VPN credentials originating from Cloudflare WARP tunnels and European infrastructure providers. They deploy the GhostContainer backdoor on Microsoft Exchange servers, exploiting CVE-2020-0688 and incorporating components from Neo-reGeorg and ysoserial. For traffic tunneling, the group uses Microsoft Dev Tunnels combined with rdp2tcp, masking malicious tools as legitimate software hosted on GitHub repositories. They exploit vulnerabilities including CVE-2019-0708 (BlueKeep) for lateral movement and perform DCSync attacks against Active Directory to compromise domain controllers. The group employs sophisticated techniques for persistence and privilege escalation across corporate networks.",
+      "id": "report--0f722b91-075e-46ca-ae65-265c709f58c3",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-16T13:05:32.065Z",
+      "name": "NightEagle targets Russian companies",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--0a25dfba-a2ad-472f-af1b-6dd6ebe7a10d",
+        "indicator--966e2583-7649-453e-bc7b-cea10c71efdc",
+        "indicator--17b91f61-659d-435e-ad3e-4f42a7384988",
+        "indicator--62d7a214-e3a8-49d3-ac5b-4a433a79e6d7",
+        "indicator--e52725f2-ff8f-46da-ad6a-9a71712251af",
+        "indicator--4054ae5e-f8c5-40a8-995a-598863df69bb",
+        "threat-actor--8ab0177c-0351-4881-bf09-cd98706c9bf9",
+        "vulnerability--fb71555e-beb1-4059-aaa8-f78e41e86f6b",
+        "vulnerability--1dbe929a-a87d-44fa-9ed3-794effc9d37d"
+      ],
+      "published": "2026-09-16T12:31:14.062Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-16T12:31:14.062Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-16T12:31:14.062Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "description": "",
+      "id": "indicator--0a25dfba-a2ad-472f-af1b-6dd6ebe7a10d",
+      "labels": [],
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "OTX pulse_name=NightEagle targets Russian companies",
+      "pattern": "[file:hashes.MD5 = '1dcafb7f8448683281106b06dd22409a']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T12:31:14.000Z"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "description": "",
+      "id": "indicator--966e2583-7649-453e-bc7b-cea10c71efdc",
+      "labels": [],
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "OTX pulse_name=NightEagle targets Russian companies",
+      "pattern": "[file:hashes.MD5 = '1f3034b706c78b35d8e34044e68c693a']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T12:31:14.000Z"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "description": "",
+      "id": "indicator--17b91f61-659d-435e-ad3e-4f42a7384988",
+      "labels": [],
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "OTX pulse_name=NightEagle targets Russian companies",
+      "pattern": "[file:hashes.MD5 = '3ecd1cd627d0340c92901a478a7caad8']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T12:31:14.000Z"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "description": "",
+      "id": "indicator--62d7a214-e3a8-49d3-ac5b-4a433a79e6d7",
+      "labels": [],
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "OTX pulse_name=NightEagle targets Russian companies",
+      "pattern": "[file:hashes.MD5 = '4aa9fb1bf9223dfcdac920759bc7a3c7']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T12:31:14.000Z"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "description": "",
+      "id": "indicator--e52725f2-ff8f-46da-ad6a-9a71712251af",
+      "labels": [],
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "OTX pulse_name=NightEagle targets Russian companies",
+      "pattern": "[file:hashes.'SHA-1' = '138614a0dd4017855bc379233685364a6f955ad9']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T12:31:14.000Z"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "description": "",
+      "id": "indicator--4054ae5e-f8c5-40a8-995a-598863df69bb",
+      "labels": [],
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "OTX pulse_name=NightEagle targets Russian companies",
+      "pattern": "[file:hashes.'SHA-256' = '99cb8000ab5e4625a2a23834dde681c25eee9095bb4fa751458bcc0cec6e194f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T12:31:14.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-16T12:31:14.062Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--8ab0177c-0351-4881-bf09-cd98706c9bf9",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-16T12:31:14.062Z",
+      "name": "NightEagle",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2019-0708",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--fb71555e-beb1-4059-aaa8-f78e41e86f6b",
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "CVE-2019-0708",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-16T12:31:14.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2020-0688",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--1dbe929a-a87d-44fa-9ed3-794effc9d37d",
+      "modified": "2026-09-16T12:31:14.000Z",
+      "name": "CVE-2020-0688",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

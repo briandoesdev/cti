@@ -1,0 +1,160 @@
+{
+  "id": "bundle--5ebe80a2-7ecc-49bc-9420-47d1cb0ddcdf",
+  "objects": [
+    {
+      "created": "2026-09-16T07:07:09.394Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Mythic is an open-source collaborative command-and-control framework with plugin-based architecture supporting multiple agent types and transport profiles. It features a web-based operator interface used by red teams for authorized engagements, though threat actors have also deployed it in unauthorized intrusions. Analysis identifies 131 unique hosts exposing Mythic on the public Internet, with 115 carrying default certificate configurations. The infrastructure spans predominantly DigitalOcean, AWS, and Azure environments, concentrated in the United States, Hong Kong, and China. Default deployment artifacts including TLS certificates with O=Mythic subjects, port 7443 responses, and internal PKI chains enable detection. Multi-framework clusters suggest training environments, while isolated deployments with custom domains and staged payloads indicate operational use with Discord-based transports and steganographic techniques.",
+      "id": "report--5ebe80a2-7ecc-49bc-9420-47d1cb0ddcdf",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-16T10:56:55.489Z",
+      "name": "Mythic C2 Activity at Internet Scale",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--6d91df2d-7e2a-4645-b0d3-3d25c282235f",
+        "indicator--25e647d1-f7ab-4d77-8e9e-416db8bbe19b",
+        "indicator--b2f741e9-7cc2-4cd9-a11f-e70270034994",
+        "indicator--37f4c6a2-63ce-47fa-a58a-bbbb597e841c",
+        "indicator--c4150879-6510-437a-b4db-0485fd98a283",
+        "indicator--4dabede9-9eed-4bb0-b11a-d864c2c12af8",
+        "indicator--18c4d4ab-0820-4e41-889b-e0514c79a1f0"
+      ],
+      "published": "2026-09-16T07:07:09.394Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-16T07:07:09.394Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-16T07:07:09.394Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-16T10:47:36.000Z",
+      "description": " / CC=US ASN=AS398101 godaddy.com  llc",
+      "id": "indicator--6d91df2d-7e2a-4645-b0d3-3d25c282235f",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:47:36.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '192.169.176.54']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:47:36.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-09-16T10:47:36.000Z",
+      "description": " / CC=US ASN=AS26496 godaddy.com  llc",
+      "id": "indicator--25e647d1-f7ab-4d77-8e9e-416db8bbe19b",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:47:36.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '68.178.202.150']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:47:36.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-09-16T10:47:36.000Z",
+      "description": " / CC=US ASN=AS26496 godaddy.com  llc",
+      "id": "indicator--b2f741e9-7cc2-4cd9-a11f-e70270034994",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:47:36.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '68.178.205.17']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:47:36.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-09-16T10:48:34.000Z",
+      "description": " / CC=US ASN=AS14061 digitalocean  llc",
+      "id": "indicator--37f4c6a2-63ce-47fa-a58a-bbbb597e841c",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:48:34.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '142.93.52.11']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:48:34.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-09-16T10:48:34.000Z",
+      "description": " / CC=US ASN=ASNone",
+      "id": "indicator--c4150879-6510-437a-b4db-0485fd98a283",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:48:34.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '170.64.183.242']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:48:34.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-09-16T10:48:34.000Z",
+      "description": " / CC=DE ASN=AS210558 1337 services gmbh",
+      "id": "indicator--4dabede9-9eed-4bb0-b11a-d864c2c12af8",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:48:34.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '194.26.192.117']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:48:34.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-09-16T10:48:34.000Z",
+      "description": " / CC=US ASN=AS25752 methean professional  llc",
+      "id": "indicator--18c4d4ab-0820-4e41-889b-e0514c79a1f0",
+      "labels": [
+        "command_and_control"
+      ],
+      "modified": "2026-09-16T10:48:34.000Z",
+      "name": "OTX pulse_name=Mythic C2 Activity at Internet Scale",
+      "pattern": "[ipv4-addr:value = '65.87.7.11']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-16T10:48:34.000Z",
+      "valid_until": "2026-09-18T00:00:00.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
