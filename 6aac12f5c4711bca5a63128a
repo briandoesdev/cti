@@ -1,0 +1,50 @@
+{
+  "id": "bundle--7f8d0a15-36ae-4034-929f-390d6d9479a2",
+  "objects": [
+    {
+      "created": "2026-09-17T16:19:01.858Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "Settra is a ransomware variant first observed in June 2026 that targets organizations through VPNs or compromised credentials. Two incidents were investigated in July and September 2026, affecting the consumer services, retail, and manufacturing sectors. Attackers deployed MeshAgent RMM for persistence, naming ransomware executables after victim domain names. The malicious activity included file encryption with .locked or .locked_wip extensions, deployment of RESTORE_FILES.txt ransom notes, clearing Windows event logs, and disabling Windows recovery options using reagentc and diskpart utilities. One incident featured Bring Your Own Vulnerable Driver (BYOVD) tactics using gdrv.sys. A notable operational security failure occurred when attackers misspelled the Windows Defender Event Log path, preventing its deletion. Both attacks followed remarkably similar operational patterns, with MeshAgent installations pointing to different C2 IP addresses (45.13.122[.]7 and 193.5.65[.]114), and malicious workstation WIN...",
+      "id": "report--7f8d0a15-36ae-4034-929f-390d6d9479a2",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-18T08:36:16.363Z",
+      "name": "Ready, Settra, Go: New Settra Ransomware Variant Deploys MeshAgent RMM",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--6e7f4289-4fe2-4deb-a346-0038644ff710"
+      ],
+      "published": "2026-09-17T16:19:01.858Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-17T16:19:01.858Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-17T16:19:01.858Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-17T16:19:02.000Z",
+      "description": "",
+      "id": "indicator--6e7f4289-4fe2-4deb-a346-0038644ff710",
+      "labels": [],
+      "modified": "2026-09-17T16:19:02.000Z",
+      "name": "OTX pulse_name=Ready, Settra, Go: New Settra Ransomware Variant Deploys MeshAgent RMM",
+      "pattern": "[ipv4-addr:value = '193.5.65.114']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T16:19:02.000Z",
+      "valid_until": "2026-10-17T16:00:00.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

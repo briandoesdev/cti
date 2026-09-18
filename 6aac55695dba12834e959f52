@@ -1,0 +1,292 @@
+{
+  "id": "bundle--e8da4059-e285-4138-8106-19fda9b94e29",
+  "objects": [
+    {
+      "created": "2026-09-17T21:02:33.191Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "An Israeli influence-for-hire company called BlackCore has been identified conducting digital manipulation campaigns across multiple countries. The company operates through a sophisticated infrastructure offering services including discourse dominance, organic engagement manipulation, and counter-operations. Researchers identified a specific campaign involving a 14-week training program delivered to Angolan government employees in early 2026, which included the creation and deployment of fake social media personas and coordinated inauthentic behavior. The operation utilized AI-generated profile pictures, fake news outlets like 'Agita News', and coordinated amplification tactics across Facebook, Instagram, and TikTok. BlackCore's promotional materials openly advertised their capabilities to conduct deceptive influence operations on behalf of government clients, demonstrating how influence-for-hire services have become accessible to state actors seeking to manipulate online discourse.",
+      "id": "report--e8da4059-e285-4138-8106-19fda9b94e29",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-18T08:51:52.996Z",
+      "name": "BlackCore\u2019s Influence Operations for Hire",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--2d59cb1c-bca5-4a67-93a2-266be3f9af2e",
+        "indicator--23e0d1f6-6b23-4954-84ca-d3ba866d276a",
+        "indicator--f5670d80-298a-452f-9d77-24efb6581ea5",
+        "indicator--3989b7d2-dab4-44fa-a524-464918f6e1ba",
+        "indicator--a3699753-3122-4ae1-823f-aab6680c4ba1",
+        "indicator--ba181214-2d06-44e3-a237-f8900c749cdd",
+        "indicator--7cf60ad4-c6c7-43f0-a8aa-1b3fcf116dc2",
+        "indicator--af72058c-66a2-4a39-a53e-e42fc452bcf8",
+        "indicator--a6ad29ad-f1bc-490b-8398-ca9b9f1edbe0",
+        "indicator--6efb9ed8-e0cb-4396-8840-121537d6042d",
+        "indicator--7ee91765-d4f7-47a1-9c06-28ad402dc460",
+        "indicator--b8601c6d-f80d-4c5d-9999-b7a51408762b",
+        "threat-actor--ad0e8e46-2eef-44ef-b4b4-7db5d50a88d9"
+      ],
+      "published": "2026-09-17T21:02:33.191Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-17T21:02:33.191Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-17T21:02:33.191Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--2d59cb1c-bca5-4a67-93a2-266be3f9af2e",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'agitanews.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--23e0d1f6-6b23-4954-84ca-d3ba866d276a",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--f5670d80-298a-452f-9d77-24efb6581ea5",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'angola-plan.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--3989b7d2-dab4-44fa-a524-464918f6e1ba",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'api.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--a3699753-3122-4ae1-823f-aab6680c4ba1",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'auth.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--ba181214-2d06-44e3-a237-f8900c749cdd",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'ava.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--7cf60ad4-c6c7-43f0-a8aa-1b3fcf116dc2",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'demo.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--af72058c-66a2-4a39-a53e-e42fc452bcf8",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'en.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--a6ad29ad-f1bc-490b-8398-ca9b9f1edbe0",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'full-report.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--6efb9ed8-e0cb-4396-8840-121537d6042d",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'landing.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--7ee91765-d4f7-47a1-9c06-28ad402dc460",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'photos.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "created": "2026-09-17T21:02:33.000Z",
+      "description": "",
+      "id": "indicator--b8601c6d-f80d-4c5d-9999-b7a51408762b",
+      "labels": [],
+      "modified": "2026-09-17T21:02:33.000Z",
+      "name": "OTX pulse_name=BlackCore\u2019s Influence Operations for Hire",
+      "pattern": "[domain-name:value = 'proposals.blackcore.online']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-17T21:02:33.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-17T21:02:33.191Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--ad0e8e46-2eef-44ef-b4b4-7db5d50a88d9",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-17T21:02:33.191Z",
+      "name": "BlackCore",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
