@@ -1,0 +1,251 @@
+{
+  "id": "bundle--3e9a400a-af90-4b30-b0ec-9a6eb4414f29",
+  "objects": [
+    {
+      "created": "2026-09-18T12:51:25.360Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "PolinRider operators compromised a GitHub account to insert malicious code into development versions of visanduma/nova-two-factor, a Packagist package with over 700,000 downloads. The campaign spreads through compromised developer accounts and Git repositories across multiple ecosystems including npm, PyPI, Go modules, Packagist, and Chrome extensions. The operators use Git history rewriting, payload concealment in configuration files and font files, automatic execution through IDE tasks, and staged payload delivery via dead-drop mechanisms like EtherHiding and NullReceiver. Primary infection occurs through Git-based collaboration rather than direct package registry compromise, with PHP projects targeted using obfuscated JavaScript executed through shell_exec. The campaign appears linked to North Korean operators focused on cryptocurrency theft.",
+      "id": "report--3e9a400a-af90-4b30-b0ec-9a6eb4414f29",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-18T14:04:34.531Z",
+      "name": "PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--0e506495-8103-4c54-a976-4bfd9b353e40",
+        "indicator--19a9ca76-5a67-40fd-b220-9b794184b7d8",
+        "indicator--4e520842-a4ac-4da5-b760-cbedeaff11cf",
+        "indicator--44e822ba-3a37-4d3e-9148-f048fdf8d1b3",
+        "indicator--f24416b8-49f6-434c-aaa2-49131560fd0d",
+        "indicator--e4a2367d-dec0-4f66-b115-31345b5807bf",
+        "indicator--d1d35ea3-eef6-4a7f-8da0-04fd68de2f4a",
+        "indicator--86a69c0c-7496-4a68-a963-beb751598aa8",
+        "indicator--3d90f60c-c5fa-4696-93a0-bf08c0aa3f79",
+        "threat-actor--fc62b006-c47b-4055-9dc3-6a9d2cbfb07c"
+      ],
+      "published": "2026-09-18T12:51:25.360Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-18T12:51:25.360Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-18T12:51:25.360Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--0e506495-8103-4c54-a976-4bfd9b353e40",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[file:hashes.'SHA-256' = '139ea03dcddf4aa810d55740be3cf6c92ce7a9f3cbcbbb35440e25b769a87683']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--19a9ca76-5a67-40fd-b220-9b794184b7d8",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[file:hashes.'SHA-256' = '515a53291d25d229e1f9fa72e66407e1cfd7e77c91478400b24d5185af68531a']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--4e520842-a4ac-4da5-b760-cbedeaff11cf",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[file:hashes.'SHA-256' = '7d47c430e6e404dc2fa8b4837678d1cbdb4d0aeacec9b405655cab79d54a2ad9']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--44e822ba-3a37-4d3e-9148-f048fdf8d1b3",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[file:hashes.'SHA-256' = 'b7ede935d4979146b55f12b9eec7c83b61962b478f5dc9b8db251e539ec2abd3']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--f24416b8-49f6-434c-aaa2-49131560fd0d",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[file:hashes.'SHA-256' = 'ccb187dc9de0cc7477c9817ae53365d273e121407c0305f863e2ab67c35d6395']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--e4a2367d-dec0-4f66-b115-31345b5807bf",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[ipv4-addr:value = '166.88.134.62']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--d1d35ea3-eef6-4a7f-8da0-04fd68de2f4a",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[ipv4-addr:value = '166.88.73.46']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--86a69c0c-7496-4a68-a963-beb751598aa8",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[ipv4-addr:value = '193.247.144.38']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:26.000Z",
+      "description": "",
+      "id": "indicator--3d90f60c-c5fa-4696-93a0-bf08c0aa3f79",
+      "labels": [],
+      "modified": "2026-09-18T12:51:26.000Z",
+      "name": "OTX pulse_name=PolinRider Spreads Through Compromised GitHub Accounts and Packagist",
+      "pattern": "[ipv4-addr:value = '23.27.13.135']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:26.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-18T12:51:25.360Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--fc62b006-c47b-4055-9dc3-6a9d2cbfb07c",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-18T12:51:25.360Z",
+      "name": "PolinRider",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "bundle--1a092ecd-321d-4e45-81b5-72613aeb16bf",
+  "objects": [
+    {
+      "created": "2026-09-18T12:51:24.556Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "LabubaRAT is a custom, unsigned 64-bit Rust-based remote access trojan identified by Blackpoint, designed to masquerade as legitimate NVIDIA software. It provides comprehensive remote access capabilities including command execution, file operations, screen capture, and SOCKS5 proxying. The malware features configurable enrollment fields and an internal ZM_ configuration namespace, suggesting it is built on a reusable, multi-tenant framework consistent with a malware-as-a-service offering. LabubaRAT is managed through an associated backend infrastructure called LabubaPanel, hosted on German providers. The delivery mechanism utilized the RAT's own JavaScript execution capability. First observed in July 2026, it targets Windows platforms and employs various evasion techniques including masquerading as NVIDIA components and abusing legitimate Microsoft build utilities.",
+      "id": "report--1a092ecd-321d-4e45-81b5-72613aeb16bf",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-18T13:59:45.795Z",
+      "name": "LabubaRAT Threat Snapshot",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--0cb44445-4f97-4723-a582-03ff9ce8807d",
+        "indicator--2928cbe7-34bc-415c-82d7-7bae47e93791",
+        "indicator--dd332204-c5a9-47f8-aba7-f9478934f120",
+        "indicator--ce55e151-e0a1-4b5b-afb8-c2067202a8cf",
+        "indicator--d0ae9b95-ee83-4d76-84b8-d0e64ef8f689",
+        "indicator--d409d1bd-656e-4e6d-9549-5a7fd652a4fc"
+      ],
+      "published": "2026-09-18T12:51:24.556Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-18T12:51:24.556Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-18T12:51:24.556Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-18T12:51:25.000Z",
+      "description": "",
+      "id": "indicator--0cb44445-4f97-4723-a582-03ff9ce8807d",
+      "labels": [],
+      "modified": "2026-09-18T12:51:25.000Z",
+      "name": "OTX pulse_name=LabubaRAT Threat Snapshot",
+      "pattern": "[file:hashes.MD5 = 'd8bf355a198fb5db3ea65cfdfcdfbd19']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:25.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:25.000Z",
+      "description": "",
+      "id": "indicator--2928cbe7-34bc-415c-82d7-7bae47e93791",
+      "labels": [],
+      "modified": "2026-09-18T12:51:25.000Z",
+      "name": "OTX pulse_name=LabubaRAT Threat Snapshot",
+      "pattern": "[file:hashes.'SHA-256' = 'b7443b0ab48d2f5786d1b6f3a580f02621e9ae5a3877ee3a44e01df13d984328']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:25.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:25.000Z",
+      "description": "",
+      "id": "indicator--dd332204-c5a9-47f8-aba7-f9478934f120",
+      "labels": [],
+      "modified": "2026-09-18T12:51:25.000Z",
+      "name": "OTX pulse_name=LabubaRAT Threat Snapshot",
+      "pattern": "[ipv4-addr:value = '168.222.254.204']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:25.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:25.000Z",
+      "description": "",
+      "id": "indicator--ce55e151-e0a1-4b5b-afb8-c2067202a8cf",
+      "labels": [],
+      "modified": "2026-09-18T12:51:25.000Z",
+      "name": "OTX pulse_name=LabubaRAT Threat Snapshot",
+      "pattern": "[ipv4-addr:value = '191.44.109.130']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:25.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:25.000Z",
+      "description": "",
+      "id": "indicator--d0ae9b95-ee83-4d76-84b8-d0e64ef8f689",
+      "labels": [],
+      "modified": "2026-09-18T12:51:25.000Z",
+      "name": "OTX pulse_name=LabubaRAT Threat Snapshot",
+      "pattern": "[ipv4-addr:value = '87.120.108.18']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:25.000Z",
+      "valid_until": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T12:51:25.000Z",
+      "description": "",
+      "id": "indicator--d409d1bd-656e-4e6d-9549-5a7fd652a4fc",
+      "labels": [],
+      "modified": "2026-09-18T12:51:25.000Z",
+      "name": "OTX pulse_name=LabubaRAT Threat Snapshot",
+      "pattern": "[domain-name:value = 'pipicka.xyz']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T12:51:25.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

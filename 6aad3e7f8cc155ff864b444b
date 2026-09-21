@@ -1,0 +1,263 @@
+{
+  "id": "bundle--07a9cebb-fe5a-41cf-8d90-9d9e146ffa6b",
+  "objects": [
+    {
+      "created": "2026-09-18T13:37:03.804Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A new JavaScript infostealer dubbed WeaselBiscuit has been discovered hidden in 11 malicious npm packages. This lean malware shares operational similarities with DPRK-linked BeaverTail and OtterCookie families but features a stripped-down architecture. WeaselBiscuit deploys through npm imports, executes a detached Node process, retrieves its payload from Npoint URLs, and communicates with a C2 server at 103.170.217.184:8787. The malware profiles infected hosts, steals Chrome extension storage containing wallet signing states, captures clipboard contents, and logs Windows keystrokes when commanded. Unlike its predecessors, it lacks wallet-draining code, browser password decryption, Python second stages, screenshots, and remote shell capabilities. The operation uses numeric campaign identifiers embedded in package names for tracking. While technical overlap suggests DPRK attribution, particularly through Npoint dead-drop patterns and nested IP geolocation lookups, definitive attribution requires additional c...",
+      "id": "report--07a9cebb-fe5a-41cf-8d90-9d9e146ffa6b",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-18T14:25:31.206Z",
+      "name": "WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--fc2e8291-0890-4005-8d53-13099827a625",
+        "indicator--07e5b2d4-dc73-4dba-8534-84616d1f479d",
+        "indicator--3f24da29-f7db-46ee-b082-3810924d8f02",
+        "indicator--2ac3c19b-f8f0-4067-b760-6bd8ad716536",
+        "indicator--df563ab2-ec59-4610-ace3-7e08ef8e6955",
+        "indicator--a4c3d082-4510-4a3b-9955-21d895e20928",
+        "indicator--b5b291ef-103a-413a-b910-01c78ce850fd",
+        "indicator--bc99d7c0-45e2-45d8-a04b-6ca851dfe9fe",
+        "indicator--3cc5deec-dacd-4b82-99ff-0221744f2174",
+        "indicator--b668463f-06a2-4ac3-9997-aaa4e856e463",
+        "threat-actor--1e252b41-4706-4a48-81c6-793b1c436d97"
+      ],
+      "published": "2026-09-18T13:37:03.804Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-18T13:37:03.804Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-18T13:37:03.804Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--fc2e8291-0890-4005-8d53-13099827a625",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[file:hashes.'SHA-256' = '7b15605f23b131b3eeea57e031ae7cb32fc4b78c7bbb2025aa7a561ea5ae5159']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--07e5b2d4-dc73-4dba-8534-84616d1f479d",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/24c12c4b66a29747764f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--3f24da29-f7db-46ee-b082-3810924d8f02",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/24c25d5f5fcbb0992a4f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--2ac3c19b-f8f0-4067-b760-6bd8ad716536",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/33e8d008c334b060adad']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--df563ab2-ec59-4610-ace3-7e08ef8e6955",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/37c0a0c68bf7a94ed731']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--a4c3d082-4510-4a3b-9955-21d895e20928",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/641d37178a880b1e8b8f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--b5b291ef-103a-413a-b910-01c78ce850fd",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/933a731a5e97f4b45249']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T13:37:04.000Z",
+      "description": "",
+      "id": "indicator--bc99d7c0-45e2-45d8-a04b-6ca851dfe9fe",
+      "labels": [],
+      "modified": "2026-09-18T13:37:04.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'https://api.npoint.io/ddae72efbb6714fae922']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T13:37:04.000Z"
+    },
+    {
+      "created": "2026-09-18T14:24:35.000Z",
+      "description": " / CC=IN ASN=AS133292 ads royalnet communication pvt ltd",
+      "id": "indicator--3cc5deec-dacd-4b82-99ff-0221744f2174",
+      "labels": [],
+      "modified": "2026-09-18T14:24:35.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[ipv4-addr:value = '103.170.217.184']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T14:24:35.000Z",
+      "valid_until": "2026-10-18T14:00:00.000Z"
+    },
+    {
+      "created": "2026-09-18T14:24:35.000Z",
+      "description": "",
+      "id": "indicator--b668463f-06a2-4ac3-9997-aaa4e856e463",
+      "labels": [],
+      "modified": "2026-09-18T14:24:35.000Z",
+      "name": "OTX pulse_name=WeaselBiscuit Strips BeaverTail and OtterCookie Down to Essentials",
+      "pattern": "[url:value = 'http://103.170.217.184:8787']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-18T14:24:35.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-18T13:37:03.804Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--1e252b41-4706-4a48-81c6-793b1c436d97",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-18T13:37:03.804Z",
+      "name": "DPRK",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
