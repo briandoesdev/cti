@@ -1,0 +1,79 @@
+{
+  "id": "bundle--ceb6e0ea-b87b-4b1f-bd03-097e134e61e8",
+  "objects": [
+    {
+      "created": "2026-09-22T07:30:17.820Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A sophisticated six-month campaign targeting quantitative and DeFi developers through malicious npm packages disguised as legitimate mathematics libraries. The operation employs encrypted loaders that trigger only when specific cryptographic operations are performed, specifically when solving linear equations with predetermined matrices. Command and control infrastructure uses Ethereum Sepolia testnet smart contracts as dead drops, alongside a secondary Slack channel, enabling encrypted tasking of compromised systems. The threat actors manufactured millions of fake downloads using GitHub Actions workers to establish false credibility. Fourteen smart contracts were deployed across five operator wallets, managing over 1,000 encrypted taskings to enrolled victims. The campaign demonstrates advanced operational security with disposable accounts, encrypted payloads sealed under ephemeral keys, and infection markers hidden in license files.",
+      "id": "report--ceb6e0ea-b87b-4b1f-bd03-097e134e61e8",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-22T08:00:13.556Z",
+      "name": "Equation of Compromise: Anatomy of a Live npm Supply-Chain Campaign",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--9f7ccdc6-a2c2-465a-b5f4-a4539f8a4069",
+        "indicator--41f2baed-fb3d-4de3-9c2f-2a9711941a08",
+        "indicator--7beeffca-42d1-4b24-8b30-3cba120988de"
+      ],
+      "published": "2026-09-22T07:30:17.820Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-22T07:30:17.820Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-22T07:30:17.820Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-22T07:30:18.000Z",
+      "description": "",
+      "id": "indicator--9f7ccdc6-a2c2-465a-b5f4-a4539f8a4069",
+      "labels": [],
+      "modified": "2026-09-22T07:30:18.000Z",
+      "name": "OTX pulse_name=Equation of Compromise: Anatomy of a Live npm Supply-Chain Campaign",
+      "pattern": "[file:hashes.MD5 = '91e020c13cb97a6365135b53b0d0fe5f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T07:30:18.000Z"
+    },
+    {
+      "created": "2026-09-22T07:30:18.000Z",
+      "description": "",
+      "id": "indicator--41f2baed-fb3d-4de3-9c2f-2a9711941a08",
+      "labels": [],
+      "modified": "2026-09-22T07:30:18.000Z",
+      "name": "OTX pulse_name=Equation of Compromise: Anatomy of a Live npm Supply-Chain Campaign",
+      "pattern": "[file:hashes.MD5 = 'd3d6e819028346a0b973bd5dd371c468']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T07:30:18.000Z"
+    },
+    {
+      "created": "2026-09-22T07:30:18.000Z",
+      "description": "",
+      "id": "indicator--7beeffca-42d1-4b24-8b30-3cba120988de",
+      "labels": [],
+      "modified": "2026-09-22T07:30:18.000Z",
+      "name": "OTX pulse_name=Equation of Compromise: Anatomy of a Live npm Supply-Chain Campaign",
+      "pattern": "[file:hashes.MD5 = 'dc7257d09fab42eca2c354c32fec1938']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T07:30:18.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

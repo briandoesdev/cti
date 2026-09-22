@@ -1,0 +1,79 @@
+{
+  "id": "bundle--417829ae-e386-4211-8ff0-0ac868fb1214",
+  "objects": [
+    {
+      "created": "2026-09-22T07:27:17.450Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "This document analyzes multiple cybersecurity incidents involving various threat actors and malicious campaigns. The analysis covers sophisticated attack methodologies including exploitation of vulnerabilities, deployment of specialized malware tools, and targeting of critical infrastructure across multiple sectors. The campaigns demonstrate advanced persistent threat capabilities with focus on data exfiltration, system compromise, and lateral movement within targeted networks. Key observations include the use of social engineering tactics, exploitation of remote access vulnerabilities, and deployment of custom malware frameworks. The threat landscape encompasses government, technology, financial, and defense sectors with significant emphasis on supply chain attacks and credential harvesting operations.",
+      "id": "report--417829ae-e386-4211-8ff0-0ac868fb1214",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-22T08:00:06.165Z",
+      "name": "AI Security Incident Case: Trusted AI Platforms Become a New Channel for Malware Distribution",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--21ec25db-802b-446b-a7ce-d2a447587cfc",
+        "indicator--16e88cc6-3ecb-4c88-aee5-625922da62d5",
+        "indicator--0d4b6510-b4ed-41ce-8032-82d1acb015fc"
+      ],
+      "published": "2026-09-22T07:27:17.450Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-22T07:27:17.450Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-22T07:27:17.450Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-22T07:27:18.000Z",
+      "description": "",
+      "id": "indicator--21ec25db-802b-446b-a7ce-d2a447587cfc",
+      "labels": [],
+      "modified": "2026-09-22T07:27:18.000Z",
+      "name": "OTX pulse_name=AI Security Incident Case: Trusted AI Platforms Become a New Channel for Malware Distribution",
+      "pattern": "[domain-name:value = 'download-app.us']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T07:27:18.000Z"
+    },
+    {
+      "created": "2026-09-22T07:27:18.000Z",
+      "description": "",
+      "id": "indicator--16e88cc6-3ecb-4c88-aee5-625922da62d5",
+      "labels": [],
+      "modified": "2026-09-22T07:27:18.000Z",
+      "name": "OTX pulse_name=AI Security Incident Case: Trusted AI Platforms Become a New Channel for Malware Distribution",
+      "pattern": "[domain-name:value = 'polse.us']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T07:27:18.000Z"
+    },
+    {
+      "created": "2026-09-22T07:27:18.000Z",
+      "description": "",
+      "id": "indicator--0d4b6510-b4ed-41ce-8032-82d1acb015fc",
+      "labels": [],
+      "modified": "2026-09-22T07:27:18.000Z",
+      "name": "OTX pulse_name=AI Security Incident Case: Trusted AI Platforms Become a New Channel for Malware Distribution",
+      "pattern": "[domain-name:value = 'claude.ai.download-app.us']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T07:27:18.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
