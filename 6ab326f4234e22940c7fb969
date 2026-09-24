@@ -1,0 +1,457 @@
+{
+  "id": "bundle--5418cba1-eb38-4967-b013-46d28f744372",
+  "objects": [
+    {
+      "created": "2026-09-23T01:10:12.686Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "DarkMe, a Visual Basic 6 spy-RAT previously linked to financially-motivated APT group Water Hydra, was observed in two separate incidents affecting organizations in August 2026. Previously notable for weaponizing zero-day exploits including CVE-2023-38831 and CVE-2024-21412, this campaign abandoned sophisticated exploits in favor of basic social engineering tactics. Victims received phishing emails containing links disguised as images that delivered PIF executables. The attack chain utilized MSI installers, VB6 loaders, COM objects, and process hollowing into legitimate signed Microsoft binaries. Novel tradecraft includes using PIF files as initial payloads and implementing custom protocol handlers for persistence. The malware targets cryptocurrency wallets, password managers, trading platforms, and gaming applications, employing an inverted sandbox check against 329 applications to identify genuine user environments rather than analysis systems. This shift from targeted, exploit-driven operations to high-...",
+      "id": "report--5418cba1-eb38-4967-b013-46d28f744372",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-23T12:35:16.574Z",
+      "name": "DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--b0a327c9-c9af-4bc5-8c32-b4e19e568821",
+        "indicator--ed786b4f-23c3-4dae-9aa9-731e050274a1",
+        "indicator--e803d5cf-04f2-4905-9953-637ffbc2beb0",
+        "indicator--cec5555f-2b40-4214-bcf2-d96b013fb659",
+        "indicator--c286be01-768b-4fa3-902b-98ed8eb29923",
+        "indicator--0d4f9541-4395-44e5-a3e6-d06988c023bb",
+        "indicator--44ac252f-3655-4b1c-9a79-22b4728581d2",
+        "indicator--7d39d33e-674c-4232-8575-7f8d0346bd27",
+        "indicator--382456b8-9c3f-42f8-81b9-64100d0987b8",
+        "indicator--41165ad3-91ba-4cda-8dc4-10cd1edcf0bb",
+        "indicator--2b5c7730-5cf6-4c32-8d3c-308d2a013644",
+        "indicator--2ada34f8-6611-4263-8dfc-cb7b4bc52ddf",
+        "indicator--a1f09fa1-fc4d-49e3-9db5-dedfc0062187",
+        "indicator--d1f929f1-98c9-43de-81b9-cd7945724213",
+        "indicator--09db4186-ce09-48c0-9395-3229502e933f",
+        "indicator--b373838a-a75b-409d-a342-e0e70eeabcda",
+        "indicator--44839f69-b643-43e2-9b85-3305bfe830f4",
+        "indicator--dfeb61e7-14a1-473f-b48a-bbbc0cc5e3ae",
+        "indicator--de95168b-6d00-4b3d-9b59-189d4ff5daf9",
+        "indicator--18b61b80-8761-4758-84c3-26c070679ac9",
+        "threat-actor--c2d58424-2fd3-4179-8bbe-3506eae4ce50",
+        "vulnerability--0177b5b9-a964-4101-98f5-471ee6c07f9d",
+        "vulnerability--267f7acb-d61f-4c2a-b438-2aa839ebc25a",
+        "vulnerability--fffdba18-b86d-4ad5-8f0a-9ca7ef7e0ddb"
+      ],
+      "published": "2026-09-23T01:10:12.686Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-23T01:10:12.686Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-23T01:10:12.686Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--b0a327c9-c9af-4bc5-8c32-b4e19e568821",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'thatawful.boutique']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--ed786b4f-23c3-4dae-9aa9-731e050274a1",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.MD5 = '0928d307c1fe675079d40c3a3d1f5c78']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--e803d5cf-04f2-4905-9953-637ffbc2beb0",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-1' = '88bdcc4c6a78430a21d41ee088ffc0dac518a17d']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--cec5555f-2b40-4214-bcf2-d96b013fb659",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '1c923c685f97e556f241d0f1880283500a61dc7ecae8cafe75f34c720ff6b918']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--c286be01-768b-4fa3-902b-98ed8eb29923",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '3052352ac811c48590f0239281312c35560fc06b4dc39790e365eb1e7cab8634']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--0d4f9541-4395-44e5-a3e6-d06988c023bb",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '394c93dfbb7581c66a23c52b20cd90b31415c0825a2eab7107e60ee3fe693c04']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--44ac252f-3655-4b1c-9a79-22b4728581d2",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '4a18f65ab7de7be385cbcebc78c9ae49334294f93726822b8900f9b7a324a6b0']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--7d39d33e-674c-4232-8575-7f8d0346bd27",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '52b242047a8055c0936b384b952c1c16c1072a590610140b01f4acefa8ae883a']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--382456b8-9c3f-42f8-81b9-64100d0987b8",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '54ed18aa883b53794810be0428b3a0167758183c5b3ba5660af747dc81dd5b76']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--41165ad3-91ba-4cda-8dc4-10cd1edcf0bb",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = '9fb5888f9ac99227a35f3e08ca08bfb9eed676e1f91638599eba0d7a5aac847f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--2b5c7730-5cf6-4c32-8d3c-308d2a013644",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[file:hashes.'SHA-256' = 'd7185bd7b450b478c793ece3025bdd867eed70bb7b739a5f26375b5ba6cf0d93']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--2ada34f8-6611-4263-8dfc-cb7b4bc52ddf",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[url:value = 'https://onlineview365.com/propi.msi']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--a1f09fa1-fc4d-49e3-9db5-dedfc0062187",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[url:value = 'https://readonline365.com/view/image.png']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--d1f929f1-98c9-43de-81b9-cd7945724213",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'advancedfuturetechnology.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--09db4186-ce09-48c0-9395-3229502e933f",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'megchartedbk7.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--b373838a-a75b-409d-a342-e0e70eeabcda",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'onlineview365.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--44839f69-b643-43e2-9b85-3305bfe830f4",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'readonline365.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--dfeb61e7-14a1-473f-b48a-bbbc0cc5e3ae",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'sharedfuturetech.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--de95168b-6d00-4b3d-9b59-189d4ff5daf9",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'storageonline.me']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "description": "",
+      "id": "indicator--18b61b80-8761-4758-84c3-26c070679ac9",
+      "labels": [],
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "OTX pulse_name=DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer",
+      "pattern": "[domain-name:value = 'viewdocument.live']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T01:10:13.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-23T01:10:12.686Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--c2d58424-2fd3-4179-8bbe-3506eae4ce50",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-23T01:10:12.686Z",
+      "name": "Water Hydra",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2023-27532",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--0177b5b9-a964-4101-98f5-471ee6c07f9d",
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "CVE-2023-27532",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2023-38831",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--267f7acb-d61f-4c2a-b438-2aa839ebc25a",
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "CVE-2023-38831",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-23T01:10:13.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2024-21412",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--fffdba18-b86d-4ad5-8f0a-9ca7ef7e0ddb",
+      "modified": "2026-09-23T01:10:13.000Z",
+      "name": "CVE-2024-21412",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

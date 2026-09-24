@@ -1,0 +1,79 @@
+{
+  "id": "bundle--8c6c3b0e-30ec-4fec-9335-1b633c192b67",
+  "objects": [
+    {
+      "created": "2026-09-23T17:33:28.958Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "AvisLoader is a newly discovered Windows malware loader that uses the Tox encrypted peer-to-peer messaging network for command-and-control communications, making traditional domain-based takedowns ineffective. The infection begins with a ClickFix social engineering technique, where victims are tricked into copying and executing malicious commands disguised as document verification steps. The loader is delivered through Cloudflare infrastructure and includes various stealth capabilities such as shortcut modification for persistence, UAC bypass attempts via UACME method 41, and process-hiding functionality through API hooking. Operators manage infected systems through a web-based Command Center that enables client management, task configuration, and payload distribution over the Tox network. The malware's architecture allows operators to maintain control by simply copying their Tox save file when relocating infrastructure, with clients automatically following without requiring domain updates.",
+      "id": "report--8c6c3b0e-30ec-4fec-9335-1b633c192b67",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-23T19:50:37.563Z",
+      "name": "Meet AvisLoader: A Windows Loader Built to Outlast a Takedown",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--c9e2687a-c29c-4c23-9309-875c4adff3d5",
+        "indicator--d41bf9c4-c852-4fef-b2d1-c51979d13e8a",
+        "indicator--0638d236-d062-4c04-9a84-4b30c2edf1c4"
+      ],
+      "published": "2026-09-23T17:33:28.958Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-23T17:33:28.958Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-23T17:33:28.958Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-23T17:33:29.000Z",
+      "description": "",
+      "id": "indicator--c9e2687a-c29c-4c23-9309-875c4adff3d5",
+      "labels": [],
+      "modified": "2026-09-23T17:33:29.000Z",
+      "name": "OTX pulse_name=Meet AvisLoader: A Windows Loader Built to Outlast a Takedown",
+      "pattern": "[file:hashes.'SHA-256' = '35dd164a7f5d8b42b9870c7009f7425b1c8cb771280c9e6c525e09f3dd13c2cc']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T17:33:29.000Z"
+    },
+    {
+      "created": "2026-09-23T17:33:29.000Z",
+      "description": "",
+      "id": "indicator--d41bf9c4-c852-4fef-b2d1-c51979d13e8a",
+      "labels": [],
+      "modified": "2026-09-23T17:33:29.000Z",
+      "name": "OTX pulse_name=Meet AvisLoader: A Windows Loader Built to Outlast a Takedown",
+      "pattern": "[file:hashes.'SHA-256' = 'cd1e835f52e5f55279dcdf3857e11bc9298ea6caa88eb214ea2d40ff5d38b5f5']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T17:33:29.000Z"
+    },
+    {
+      "created": "2026-09-23T17:33:29.000Z",
+      "description": "",
+      "id": "indicator--0638d236-d062-4c04-9a84-4b30c2edf1c4",
+      "labels": [],
+      "modified": "2026-09-23T17:33:29.000Z",
+      "name": "OTX pulse_name=Meet AvisLoader: A Windows Loader Built to Outlast a Takedown",
+      "pattern": "[file:hashes.'SHA-256' = 'f0a6870cb774a55775eda15fd39e8a17eb3169d5b9365186dae8edff07ff3975']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T17:33:29.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

@@ -1,0 +1,368 @@
+{
+  "id": "bundle--2d497245-249c-41d5-81be-733053af4ea2",
+  "objects": [
+    {
+      "created": "2026-09-23T12:17:15.059Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "In early September 2026, Chinese threat actor UTA0565 exploited unpatched zero-day vulnerabilities in Google Chrome and Microsoft Windows through sophisticated phishing campaigns. The actor registered fake domains impersonating legitimate organizations including China Digital Times and the Center for American Progress, sending targeted phishing emails to Asian government entities. Victims were directed to spoofed websites hosting an exploit chain leveraging CVE-2026-85046, CVE-2026-87491, and CVE-2026-85880. The attacks delivered CLEANGULP, a previously undocumented malware family with backdoor capabilities including command execution, file operations, and beacon object file execution. The malware communicated with command-and-control infrastructure via encrypted HTTP traffic using custom encoding. Multiple Chinese APT groups demonstrated coordinated access to this exploit kit, suggesting widespread sharing within the Chinese cyber espionage community during the vulnerability window.",
+      "id": "report--2d497245-249c-41d5-81be-733053af4ea2",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-23T13:13:30.317Z",
+      "name": "Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--111d4ca3-17da-4c03-a835-9d348c98ad1e",
+        "indicator--7cb1cec2-686d-497e-890c-d005cfc9f8fb",
+        "indicator--a0be9584-e69d-46da-8972-6ae9fd8feccf",
+        "indicator--a87deb24-7a42-445b-99ea-028aeb296907",
+        "indicator--c45d1926-e627-4649-8947-fce94420f30b",
+        "indicator--d12ff265-9484-4f23-abf9-03a51ee57134",
+        "indicator--1bd908d2-5a10-4dc6-b26f-606169c8f94d",
+        "indicator--e1ca8b46-a877-41a9-8a1a-7c4ae8213e91",
+        "indicator--19d6f27b-482f-4f39-b504-5d1873529756",
+        "indicator--38e99a67-ae15-445d-98da-2abc57a17860",
+        "indicator--cce6ac6d-bdfb-477d-9484-95a8f573e76c",
+        "indicator--d56b67ec-473f-4bbe-a180-e73c73364dbe",
+        "indicator--4a4b3b2d-aa88-4679-803a-171490626b83",
+        "indicator--10260029-3d8b-46ce-9e2d-8f8d6e596f62",
+        "threat-actor--e4152b8e-050b-497f-b8a3-70b07fd45218",
+        "vulnerability--03f9bd13-91cb-4c3a-8f0a-a64af1d4e077",
+        "vulnerability--5ba6b529-d62d-456b-ba03-da4906fa3181",
+        "vulnerability--53514084-c16c-45d7-93aa-bdf5a146f137"
+      ],
+      "published": "2026-09-23T12:17:15.059Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-23T12:17:15.059Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-23T12:17:15.059Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--111d4ca3-17da-4c03-a835-9d348c98ad1e",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[file:hashes.MD5 = '177652713dad3c128bd9195abf2b7603']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--7cb1cec2-686d-497e-890c-d005cfc9f8fb",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[file:hashes.'SHA-1' = '668aa5551315ab26b67118fbb29f8e4560a1e1af']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--a0be9584-e69d-46da-8972-6ae9fd8feccf",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[file:hashes.'SHA-256' = '8858ea412dc306b3558885af18006c5ca24689e8875733b5e13b3c2692e603cb']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--a87deb24-7a42-445b-99ea-028aeb296907",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[file:hashes.'SHA-256' = 'cbeeb7dd5e89261cde032825fd10bb80bad2e3fbf5b91fdc9137ad463ffa8f21']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--c45d1926-e627-4649-8947-fce94420f30b",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[ipv4-addr:value = '96.9.125.52']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z",
+      "valid_until": "2026-10-23T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--d12ff265-9484-4f23-abf9-03a51ee57134",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[url:value = 'https://americanprgoress.top/chrome_cleanup.exe']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--1bd908d2-5a10-4dc6-b26f-606169c8f94d",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'americanprgoress.top']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--e1ca8b46-a877-41a9-8a1a-7c4ae8213e91",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'chinadigitaltimes.top']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--19d6f27b-482f-4f39-b504-5d1873529756",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'halal-navi.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--38e99a67-ae15-445d-98da-2abc57a17860",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'halaltak.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--cce6ac6d-bdfb-477d-9484-95a8f573e76c",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'outsourcingwise.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--d56b67ec-473f-4bbe-a180-e73c73364dbe",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'personclouds.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--4a4b3b2d-aa88-4679-803a-171490626b83",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'thecovnresation.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "description": "",
+      "id": "indicator--10260029-3d8b-46ce-9e2d-8f8d6e596f62",
+      "labels": [],
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "OTX pulse_name=Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+      "pattern": "[domain-name:value = 'thecovnresation.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:17:15.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-23T12:17:15.059Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--e4152b8e-050b-497f-b8a3-70b07fd45218",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-23T12:17:15.059Z",
+      "name": "UTA0565",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-85046",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--03f9bd13-91cb-4c3a-8f0a-a64af1d4e077",
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "CVE-2026-85046",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-85880",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--5ba6b529-d62d-456b-ba03-da4906fa3181",
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "CVE-2026-85880",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-23T12:17:15.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-87491",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--53514084-c16c-45d7-93aa-bdf5a146f137",
+      "modified": "2026-09-23T12:17:15.000Z",
+      "name": "CVE-2026-87491",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

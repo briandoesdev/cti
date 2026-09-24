@@ -1,0 +1,400 @@
+{
+  "id": "bundle--71127e0a-e393-4989-9d7f-952db55f9e7e",
+  "objects": [
+    {
+      "created": "2026-09-22T11:40:06.751Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "A suspected Chinese-speaking threat actor, operating from UTC+8 timezone and linked to Red Heron, conducted extensive exploitation campaigns from May through September 2026. The adversary maintained persistent use of a single IP address to target multiple technologies including WordPress, ZyXEL switches, and various enterprise platforms. In the most severe incident, the attacker exploited WordPress vulnerabilities CVE-2026-63030 and CVE-2026-60137 to breach a western government organization, stealing over 18,000 sensitive records containing credentials and personally identifiable information. Additionally, the actor exploited CVE-2026-7273 in ZyXEL GS1900 switches, compromising 996 devices across 48 countries and exfiltrating configurations and credentials. The attacker demonstrated sophisticated capabilities including custom tool development possibly leveraging large language models, privilege escalation attempts, and systematic data exfiltration using PowerShell-based collection and staging techniques.",
+      "id": "report--71127e0a-e393-4989-9d7f-952db55f9e7e",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-23T12:41:02.977Z",
+      "name": "Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--44f54edb-da01-4b77-9624-dedf9abb5b88",
+        "indicator--a1159e12-adbe-4e5c-a763-590e7a6504ff",
+        "indicator--e415283d-5bae-47ba-9b77-1bc1a0560de1",
+        "indicator--35b473e2-f940-4198-8554-7a484da4f645",
+        "indicator--085ba015-3c0c-4a9d-9d2e-55d9b2b5d826",
+        "indicator--59f12b08-a408-4ae9-8a2b-d7f1b604c072",
+        "indicator--49ec2373-90bf-4b86-9fd1-74b23470b0c5",
+        "threat-actor--6c74bc74-ee26-4944-99fd-1ce13b551dd3",
+        "vulnerability--5a3b11ef-017e-4f7e-b2c8-0ecb6a2b42c0",
+        "vulnerability--1d1d942e-1289-4d14-8cbe-eed0819d351e",
+        "vulnerability--4fe620c3-d2b5-4f06-bbf8-f58bda4eb458",
+        "vulnerability--04def6fe-47ce-45b2-9d49-642c58140695",
+        "vulnerability--cc4d5130-64e3-49bf-8066-b4e265d52f0e",
+        "vulnerability--2a90ecd7-ca2c-4c90-9258-998a14bdf0d0",
+        "vulnerability--4a070f14-b919-4a37-ba06-8fbbc27ef865",
+        "vulnerability--0c20bb3c-9613-4d02-a96f-590323b7c8ef",
+        "vulnerability--103e0a2c-c84c-4050-8ff1-b26ad35f0df8",
+        "vulnerability--be2ba8f9-e756-44ae-ae14-e2eb7e1750ae",
+        "vulnerability--2befd315-e97c-4e83-b303-7a6bd352234f",
+        "vulnerability--b5030201-0211-418d-b4d5-65b026adac54"
+      ],
+      "published": "2026-09-22T11:40:06.751Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-22T11:40:06.751Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-22T11:40:06.751Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "description": "",
+      "id": "indicator--44f54edb-da01-4b77-9624-dedf9abb5b88",
+      "labels": [],
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[file:hashes.'SHA-256' = '0e81d80b40eaacbf6cb1e817fb1824c30a824af5cb4faca4aa9b03fd506d480f']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T11:40:07.000Z"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "description": "",
+      "id": "indicator--a1159e12-adbe-4e5c-a763-590e7a6504ff",
+      "labels": [],
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[file:hashes.'SHA-256' = '0f6e757e82c4d91df5bd249f775b9970b59dee42cc0dfe40f879d77fc16821c6']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T11:40:07.000Z"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "description": "",
+      "id": "indicator--e415283d-5bae-47ba-9b77-1bc1a0560de1",
+      "labels": [],
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[file:hashes.'SHA-256' = '2ff2945b13a4cd0e9a65c85af29ea1539e162a516466c0de682dbf9f8a4000b1']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T11:40:07.000Z"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "description": "",
+      "id": "indicator--35b473e2-f940-4198-8554-7a484da4f645",
+      "labels": [],
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[ipv4-addr:value = '74.48.66.73']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T11:40:07.000Z",
+      "valid_until": "2026-10-22T11:00:00.000Z"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "description": "",
+      "id": "indicator--085ba015-3c0c-4a9d-9d2e-55d9b2b5d826",
+      "labels": [],
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[domain-name:value = 'p3.981666.xyz']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-22T11:40:07.000Z"
+    },
+    {
+      "created": "2026-09-23T12:40:40.000Z",
+      "description": " / CC=US ASN=AS25820 it7 networks inc",
+      "id": "indicator--59f12b08-a408-4ae9-8a2b-d7f1b604c072",
+      "labels": [],
+      "modified": "2026-09-23T12:40:40.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[ipv4-addr:value = '104.225.153.141']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:40:40.000Z",
+      "valid_until": "2026-10-23T12:00:00.000Z"
+    },
+    {
+      "created": "2026-09-23T12:40:40.000Z",
+      "description": " / CC=US ASN=AS36352 colocrossing",
+      "id": "indicator--49ec2373-90bf-4b86-9fd1-74b23470b0c5",
+      "labels": [],
+      "modified": "2026-09-23T12:40:40.000Z",
+      "name": "OTX pulse_name=Open Season on Kapibala: Attacker Steals Over 18,000 Government Records Through WordPress Exploitation",
+      "pattern": "[ipv4-addr:value = '172.245.247.21']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-23T12:40:40.000Z",
+      "valid_until": "2026-10-23T12:00:00.000Z"
+    },
+    {
+      "aliases": [
+        "Comment Panda",
+        "PLA Unit 61398",
+        "APT 1",
+        "APT1",
+        "Advanced Persistent Threat 1",
+        "Byzantine Candor",
+        "Group 3",
+        "TG-8223",
+        "Comment Group",
+        "Brown Fox",
+        "GIF89a",
+        "ShadyRAT",
+        "Shanghai Group"
+      ],
+      "created": "2026-09-22T11:40:06.751Z",
+      "description": [
+        "PLA Unit 61398 (Chinese: 61398\u90e8\u961f, Pinyin: 61398 b\u00f9du\u00ec) is the Military Unit Cover Designator (MUCD)[1] of a People's Liberation Army advanced persistent threat unit that has been alleged to be a source of Chinese computer hacking attacks"
+      ],
+      "external_references": [
+        [
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://en.wikipedia.org/wiki/PLA_Unit_61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.cfr.org/interactive/cyber-operations/pla-unit-61398"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-oceansalt-delivers-wave-after-wave/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-oceansalt.pdf"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=f1265df5-6e5e-4fcc-9828-d4ddbbafd3d7&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://attack.mitre.org/groups/G0006/"
+          },
+          {
+            "source_name": "MISP Threat Actor list",
+            "url": "https://www.nytimes.com/2014/05/20/us/us-to-charge-chinese-workers-with-cyberspying.html"
+          }
+        ]
+      ],
+      "id": "threat-actor--6c74bc74-ee26-4944-99fd-1ce13b551dd3",
+      "labels": [
+        "activist"
+      ],
+      "modified": "2026-09-22T11:40:06.751Z",
+      "name": "Red Heron",
+      "spec_version": "2.1",
+      "type": "threat-actor"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2022-0847",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--5a3b11ef-017e-4f7e-b2c8-0ecb6a2b42c0",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2022-0847",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2023-54391",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--1d1d942e-1289-4d14-8cbe-eed0819d351e",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2023-54391",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-34908",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--4fe620c3-d2b5-4f06-bbf8-f58bda4eb458",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-34908",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-34909",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--04def6fe-47ce-45b2-9d49-642c58140695",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-34909",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-34910",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--cc4d5130-64e3-49bf-8066-b4e265d52f0e",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-34910",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-54569",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--2a90ecd7-ca2c-4c90-9258-998a14bdf0d0",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-54569",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-56271",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--4a070f14-b919-4a37-ba06-8fbbc27ef865",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-56271",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-60004",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--0c20bb3c-9613-4d02-a96f-590323b7c8ef",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-60004",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-60137",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--103e0a2c-c84c-4050-8ff1-b26ad35f0df8",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-60137",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-63030",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--be2ba8f9-e756-44ae-ae14-e2eb7e1750ae",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-63030",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-7273",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--2befd315-e97c-4e83-b303-7a6bd352234f",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-7273",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    },
+    {
+      "created": "2026-09-22T11:40:07.000Z",
+      "external_references": [
+        {
+          "external_id": "CVE-2026-79756",
+          "source_name": "cve"
+        }
+      ],
+      "id": "vulnerability--b5030201-0211-418d-b4d5-65b026adac54",
+      "modified": "2026-09-22T11:40:07.000Z",
+      "name": "CVE-2026-79756",
+      "spec_version": "2.1",
+      "type": "vulnerability"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "bundle--323b513c-15a8-4b49-9c2a-e11b0651d36e",
+  "objects": [
+    {
+      "created": "2026-09-24T07:56:13.523Z",
+      "created_by_ref": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "description": "ThreatDown researchers discovered CARBONATO, a Docker botnet that exploits exposed Docker daemons on port 2375. The operation was uncovered through an unauthenticated Docker registry exposed since May 2026, revealing two parallel activities: distribution of trojanized cryptocurrency wallet applications and a botnet infrastructure. The botnet leverages Hermes Agent, an MIT-licensed open-source AI framework, modified with a custom prompt directing it to execute commands via Telegram, maintain persistence, and harvest credentials. The campaign infrastructure spans multiple hosting providers including Linode, Hetzner, and Contabo, with activity documented from October 2024 through August 2026.",
+      "id": "report--323b513c-15a8-4b49-9c2a-e11b0651d36e",
+      "labels": [
+        "threat-report"
+      ],
+      "modified": "2026-09-24T07:57:47.370Z",
+      "name": "CARBONATO: a botnet built around an AI agent",
+      "object_refs": [
+        "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+        "indicator--50c8d214-41a6-4893-8380-7a6fd5745633",
+        "indicator--9144451b-74e0-4002-9cf5-2b76da9fb361",
+        "indicator--50c8d214-41a6-4893-8380-7a6fd5745633",
+        "indicator--9144451b-74e0-4002-9cf5-2b76da9fb361",
+        "indicator--87b13ac9-ef4e-47f1-9619-b4ce0e3d86a5"
+      ],
+      "published": "2026-09-24T07:56:13.523Z",
+      "spec_version": "2.1",
+      "type": "report"
+    },
+    {
+      "contact_information": "https://otx.alienvault.com/",
+      "created": "2026-09-24T07:56:13.523Z",
+      "id": "identity--ab072f15-9b87-4ee1-898f-b584d41f29b0",
+      "identity_class": "organization",
+      "modified": "2026-09-24T07:56:13.523Z",
+      "name": "Open Threat Exchange",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-09-24T07:56:14.000Z",
+      "description": "",
+      "id": "indicator--50c8d214-41a6-4893-8380-7a6fd5745633",
+      "labels": [],
+      "modified": "2026-09-24T07:56:14.000Z",
+      "name": "OTX pulse_name=CARBONATO: a botnet built around an AI agent",
+      "pattern": "[ipv4-addr:value = '213.136.79.115']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-24T07:56:14.000Z",
+      "valid_until": "2026-10-24T07:00:00.000Z"
+    },
+    {
+      "created": "2026-09-24T07:56:14.000Z",
+      "description": "",
+      "id": "indicator--9144451b-74e0-4002-9cf5-2b76da9fb361",
+      "labels": [],
+      "modified": "2026-09-24T07:56:14.000Z",
+      "name": "OTX pulse_name=CARBONATO: a botnet built around an AI agent",
+      "pattern": "[ipv4-addr:value = '190.211.124.187']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-24T07:56:14.000Z",
+      "valid_until": "2026-10-24T07:00:00.000Z"
+    },
+    {
+      "created": "2026-09-24T07:57:35.000Z",
+      "description": " / CC=DE ASN=AS51167 contabo gmbh",
+      "id": "indicator--50c8d214-41a6-4893-8380-7a6fd5745633",
+      "labels": [
+        "scanning_host"
+      ],
+      "modified": "2026-09-24T07:57:35.000Z",
+      "name": "OTX pulse_name=CARBONATO: a botnet built around an AI agent",
+      "pattern": "[ipv4-addr:value = '213.136.79.115']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-24T07:57:35.000Z",
+      "valid_until": "2026-10-24T07:00:00.000Z"
+    },
+    {
+      "created": "2026-09-24T07:57:35.000Z",
+      "description": " / CC=CR ASN=AS262145 cooperativa de electrificacin rural de san carlos r.l. (coopelesca r.l.)",
+      "id": "indicator--9144451b-74e0-4002-9cf5-2b76da9fb361",
+      "labels": [],
+      "modified": "2026-09-24T07:57:35.000Z",
+      "name": "OTX pulse_name=CARBONATO: a botnet built around an AI agent",
+      "pattern": "[ipv4-addr:value = '190.211.124.187']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-24T07:57:35.000Z",
+      "valid_until": "2026-10-24T07:00:00.000Z"
+    },
+    {
+      "created": "2026-09-24T07:57:35.000Z",
+      "description": " / CC=IR ASN=AS16322 pars online pjs",
+      "id": "indicator--87b13ac9-ef4e-47f1-9619-b4ce0e3d86a5",
+      "labels": [],
+      "modified": "2026-09-24T07:57:35.000Z",
+      "name": "OTX pulse_name=CARBONATO: a botnet built around an AI agent",
+      "pattern": "[ipv4-addr:value = '91.99.195.164']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-09-24T07:57:35.000Z",
+      "valid_until": "2026-10-24T07:00:00.000Z"
+    }
+  ],
+  "spec_version": "2.1",
+  "type": "bundle"
+}
